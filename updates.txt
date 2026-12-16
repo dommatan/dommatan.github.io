@@ -476,7 +476,7 @@ date: 2025-03-31
 title: Graph colouring, SO(3) webs and the B1 invariant
 speaker: [Victor Zhang](https://dustbringer.github.io/) (UNSW)
 abstract: We define a diagrammatic gadget equivalent to SO(3) representations and explore its relation to graph colouring. Within this, we may uncover a knot invariant that is to this diagrammatic category as the Jones polynomial is to the Temperley-Lieb algebra.
-slides: https://drive.google.com/file/d/15r_AT_iaJpc6VkuUGrqtU7kOGdN99TRZ/view?usp=sharing
+slides: files/2025-03-hdr-victor-zhang-slides.pdf
 ---
 type: hdr
 term: Term 1, 2025
