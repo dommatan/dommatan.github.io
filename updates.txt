@@ -28,9 +28,11 @@
 #  slides:   (talks) link to slides     notes: (talks) link to notes
 #  link:     (writings, conferences) a link for the title
 #  about:    (writings) a one-line description
-#  news:     the HIDDEN part: if a block has a news: line, that text
-#            goes in "Latest News" on the home page. Latest News shows
-#            the news: lines of the 3 blocks nearest the TOP of this file.
+#  news:     optional: the wording used for this item in "Latest News"
+#            on the home page. Latest News automatically lists EVERYTHING
+#            dated within the last 31 days (newest first); items without
+#            a news: line get an automatic wording. (If nothing is that
+#            recent, it shows the 3 most recent news: lines instead.)
 #
 #  Formatting: *italics*   [link text](https://...)   $x^2$
 #              write \$ for a real dollar sign, e.g. \$100

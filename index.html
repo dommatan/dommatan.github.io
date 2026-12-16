@@ -551,8 +551,24 @@
     document.querySelectorAll("div[data-seminar]").forEach(box => {
       seminar(box, entries.filter(e => e.type === box.dataset.seminar).sort(byDate));
     });
-    const news = entries.filter(e => e.news).slice(0, 3);
-    document.getElementById("newslist").innerHTML = news.map(e => dated(e, fmt(e.news))).join("") || '<li class="muted">No news yet.</li>';
+    // Latest News: everything on the site dated within the last 31 days (same window as NEW!)
+    const recent = e => { const d = dayOf(e); if (!d) return false; const age = (today - d) / 864e5; return age >= 0 && age <= 31; };
+    const talkDays = new Set(entries.filter(e => e.type === "talk").map(e => e.date));
+    const headline = e => {
+      if (e.news) return e.news;
+      const t = e.title || "", tl = e.link ? `[${t}](${e.link})` : t;
+      switch (e.type) {
+        case "hdr": return `[HDR Seminar](#hdr): ${e.speaker ? e.speaker + ", " : ""}*${t}*`;
+        case "mmp": return `[MMP Seminar](#mmp): ${e.speaker ? e.speaker + ", " : ""}*${t}*`;
+        case "talk": return `Talk${e.where ? " at " + e.where : ""}: *${t}*`;
+        case "conference": return `Attended ${tl}`;
+        case "writing": return `New notes: ${tl}`;
+        default: return tl;
+      }
+    };
+    let news = entries.filter(e => recent(e) && (e.news || e.type !== "news") && !(e.type === "conference" && talkDays.has(e.date))).sort(byDate);
+    if (!news.length) news = entries.filter(e => e.news && dayOf(e)).sort(byDate).slice(0, 3);
+    document.getElementById("newslist").innerHTML = news.map(e => dated(e, fmt(headline(e)))).join("") || '<li class="muted">No news yet.</li>';
     if (window.renderMath) window.renderMath();
     if (window.freezeAll) window.freezeAll();
   };
