@@ -56,7 +56,7 @@ date: 2026-11-16
 title: The Sarkisov program for mildly noncommutative surfaces
 where: Algebra Down Under (10th Australian Algebra Conference)
 abstract: The minimal model program tells us that to classify varieties of a given dimension we should first find some best representatives in each birational class. These representatives need not be unique, so the next question is how they relate to one another. For Mori fibre spaces, the Sarkisov program answers this: any two in the same birational class are connected by a sequence of elementary birational maps called Sarkisov links. In this talk, we will see how this extends to terminal orders on surfaces, which are mildly noncommutative analogues of smooth surfaces. As an application, we will construct division algebras over function fields of surfaces with the smallest possible $\mathbb{C}$-automorphism group.
-news: Same talk at Algebra Down Under, the 10th Australian Algebra Conference.
+news: Talk at Algebra Down Under, the 10th Australian Algebra Conference: *The Sarkisov program for mildly noncommutative surfaces*. The same talk I later gave at AustMS (above).
 slides: files/AustMS2026.pdf
 ---
 type: talk
