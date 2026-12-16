@@ -302,7 +302,7 @@ date: 2026-10-26
 title: How to Solve Chess II: Rise of the Machines
 speaker: [Leyao Zha](https://www.chess.com/member/lzha) (UNSW)
 abstract: In this talk, we will look at how the meaning of the phrase 'cheating in chess' turns from 'putting a man in a machine' to 'putting a machine in a man'.
-slides: https://drive.google.com/file/d/1Ibh3lb-VnbQnBAq0NbtUgHYX6vKpRZFB/view?usp=sharing
+slides: files/2026-10-hdr-leyao-zha-slides.pdf
 ---
 type: hdr
 term: Term 3, 2026
@@ -310,7 +310,7 @@ date: 2026-10-12
 title: A Statisticians perspective of a Mathematicians perspective of Motorsports
 speaker: [Abraham Raya](https://www.linkedin.com/in/abrahamraya) (UNSW)
 abstract: Motorsport is overtaking, defending, split-second decision-making, and physics measured in real time on real tracks. It has real-world applications and real-world interpretations; with these come noise, randomness, and stochastic systems—the natural habitat of a statistician. So what better way to analyse it than from a pure mathematical perspective? In this talk, a statistician will trespass into the domain of pure mathematics, attempting to make sense of motorsport through carefully defined terminology. Everything will be presented in terms familiar to mathematicians: the problem statement, the methodology, and the interpretation. Misunderstood theorems, and questionable analogies are guaranteed. I do not apologise.
-slides: https://drive.google.com/file/d/1_41u1Vok17EeX_t7SSkWRnxpH9Y_jmdH/view?usp=sharing
+slides: files/2026-10-hdr-abraham-raya-slides.pdf
 ---
 type: hdr
 term: Term 3, 2026
@@ -318,7 +318,7 @@ date: 2026-09-28
 title: Vertically parametrized systems and their applications
 speaker: [Joan Ferrer Rodríguez](https://www.math.ku.dk/english/staff/?pure=en/persons/763049) (University of Copenhagen)
 abstract: This talk is a brief introduction to the theory of vertically parametrized systems. These polynomial systems arise in the field of chemical reaction networks and are connected to polynomial optimization. After reviewing some of their properties for generic parameter values, I will end by describing ongoing work with Elisenda Feliu and Máté Telek about how to define discriminants over the positive orthant for such systems.
-slides: https://drive.google.com/file/d/1JdJqiJRqRKudEIfbU6aAzYt7Wh22p1w-/view?usp=sharing
+slides: files/2026-09-hdr-joan-ferrer-rodriguez-slides.pdf
 ---
 type: hdr
 term: Term 3, 2026
@@ -333,7 +333,7 @@ date: 2026-07-27
 title: A mathematical history of neural networks
 speaker: Fabian Zehetgruber (TU Wien)
 abstract: In this talk, we trace the development of artificial neural networks from the first mathematical models of biological neurons in the 1940s to modern deep-learning architectures. Rather than focusing primarily on practical breakthroughs, we examine the mathematical ideas and results that helped shape the field. We begin with the McCulloch–Pitts neuron and Rosenblatt’s perceptron before discussing the emergence of multilayer feedforward networks. We then consider the development of stochastic gradient descent and backpropagation, viewing the latter as an efficient application of the chain rule. The talk also introduces the approximation theory of neural networks, including the universal approximation theorem and quantitative approximation results for deep ReLU networks. Along the way, we place these developments within the broader history of artificial intelligence, touching on periods of optimism, the AI winters, and several major practical successes.
-slides: https://drive.google.com/file/d/1-SwCT73vsvNg6I1pS0MJOuChxEJ47nQf/view?usp=sharing
+slides: files/2026-07-hdr-fabian-zehetgruber-slides.pdf
 ---
 type: hdr
 term: Term 2, 2026
@@ -345,7 +345,7 @@ Option A: Bell Labs
 Option B: Vegas
 Option C: Wall Street
 The correct answer? All of the above. In this talk, I will tell you some of this story, and along with it some information theory, optimal play for blackjack, and how to weight your stock portfolio for MAXIMUM WEALTH using the Kelly Criterion.
-slides: https://drive.google.com/file/d/1-vwz4lBeVdUAX7NrA2udMIByGHMl0SMg/view?usp=sharing
+slides: files/2026-06-hdr-jacques-du-plooy-slides.pdf
 ---
 type: hdr
 term: Term 2, 2026
@@ -353,15 +353,15 @@ date: 2026-06-15
 title: Consequential cell suppression - a brief application of integer linear programming
 speaker: Rui Tong (UNSW)
 abstract: Government and health agencies often publish contingency tables on health counts, disaggregated by various attributes (e.g., region, age, diagnosis). Often small counts appear in the table, which is a perceived confidentiality risk, hence cell suppression is necessary. But the task is slightly non-trivial since marginal totals are also reported, thus omitted values could potentially be recalculated just from simple subtraction. Avoidance of this requires consequential suppression of further cells. We look at consequential suppression in very basic cases. The goal is simply to coerce this problem into something that an integer linear programming solver can digest. This talk is very minimal in mathematics; it is about as difficult as a second-year undergraduate mathematics assignment and is accessible to first-year audiences.
-slides: https://drive.google.com/file/d/11vOeDMAzN9B8xyyMHRgYaS2jpkESwpvx/view?usp=sharing
+slides: files/2026-06-hdr-rui-tong-slides.pdf
 ---
 type: hdr
 term: Term 2, 2026
 date: 2026-06-01
 title: How to solve chess
 speaker: [Leyao Zha](https://www.chess.com/member/lzha) (UNSW)
-abstract: In 1912, Ernst Zermelo proved the determinism of the game of chess (now known as Zermelo's theorem), i.e., either White can force a win, or Black can force a win, or both sides can force a draw. The game-theory side of solving chess was further developed by mathematicians such as Dénes Kőnig, László Kalmár and John von Neumann. In the late 1940s, the concept of computer chess was introduced by Alan Turing and Claude Shannon. In 1970, Thomas Ströhlein (as part of his PhD thesis) applied dynamic programming and retrograde analysis to produce the first endgame database, consisting of optimal solutions for major types of endgames with ≤4 pieces on the board. His work has inspired the later work of endgame tablebases; EVERY chess endgame with 7 pieces or less was solved in 2012, and a partial solution for 8 pieces was published in February 2026. As an example, in the game Kasparov vs. the World, [the following position was reached](https://drive.google.com/file/d/1IZaLA_yHlFvm0xUbnMQ6VaD2D2d3gLqr/view?usp=sharing). Nowadays the endgame tablebases show that the black side (the World) has only two moves, Qd3 and Qd5, to hold a draw. However, the World played a losing move b4 (indicated by the arrow), and Garry Kasparov proceeded to find all the winning moves and defeats the World.
-slides: https://drive.google.com/file/d/1S2Hagcuuma0I7ZgvElCOPVyUoZjkcieK/view?usp=sharing
+abstract: In 1912, Ernst Zermelo proved the determinism of the game of chess (now known as Zermelo's theorem), i.e., either White can force a win, or Black can force a win, or both sides can force a draw. The game-theory side of solving chess was further developed by mathematicians such as Dénes Kőnig, László Kalmár and John von Neumann. In the late 1940s, the concept of computer chess was introduced by Alan Turing and Claude Shannon. In 1970, Thomas Ströhlein (as part of his PhD thesis) applied dynamic programming and retrograde analysis to produce the first endgame database, consisting of optimal solutions for major types of endgames with ≤4 pieces on the board. His work has inspired the later work of endgame tablebases; EVERY chess endgame with 7 pieces or less was solved in 2012, and a partial solution for 8 pieces was published in February 2026. As an example, in the game Kasparov vs. the World, [the following position was reached](files/hdr-leyao-zha-chess-position.png). Nowadays the endgame tablebases show that the black side (the World) has only two moves, Qd3 and Qd5, to hold a draw. However, the World played a losing move b4 (indicated by the arrow), and Garry Kasparov proceeded to find all the winning moves and defeats the World.
+slides: files/2026-06-hdr-leyao-zha-slides.pdf
 ---
 type: hdr
 term: Term 1, 2026
@@ -376,7 +376,7 @@ date: 2026-03-30
 title: Monads in category theory
 speaker: Jerry Zhang (UNSW/Macquarie Uni)
 abstract: "Monads are monoid objects in the category of endofunctors", is definitely one of the definitions of all time. It is (obviously) not that helpful as a first introduction, although it does become good — eventually. Aimed at an undergraduate level, this talk will try to give a good introduction to the topic of monads — a surface level exploration to the key theory. We will show that monads which exist "in nature" often come as a way to borrow structure from another category. Alongside many free forgetful adjunctions give very well-behaved monadic structure over sets. At the end, we will give some examples of different flavours, leveraging the more general aspects in its definition.
-slides: https://drive.google.com/file/d/130b7YaiGMn7rWTnyVgRDeWxIoW4DerjS/view?usp=sharing
+slides: files/2026-03-hdr-jerry-zhang-slides.pdf
 ---
 type: hdr
 term: Term 1, 2026
@@ -392,7 +392,7 @@ date: 2026-03-02
 title: How to make \$0 on average at the casino
 speaker: Dante Burn (UNSW)
 abstract: This talk is about martingales. We will see how basic probability theory can be used to model betting strategies for fair games of chance, with the martingale betting strategy as an example. This will lead us into an introductory discussion of the martingale Hardy spaces: explaining why they are interesting, and comparing them with the $L^p$ function spaces. No prior knowledge is required for this talk.
-slides: https://drive.google.com/file/d/180Ai2Fq66IzBA55R7ICWgTCO1otXg36S/view?usp=sharing
+slides: files/2026-03-hdr-dante-burn-slides.pdf
 ---
 type: hdr
 term: Term 3, 2025
@@ -406,7 +406,7 @@ date: 2025-08-04
 title: Bundles of Fun
 speaker: Stanley Luk (UTS)
 abstract: Fibre bundles are a ubiquitous object appearing across many aspects of topology, geometry, and especially mathematical physics. One that serves so many varied purposes that it is the foundation of many structures and theories in these fields. From the idea of a fibre bundle one can: build more complicated topological spaces from simpler ones, generalise the graph of a function on a manifold, describe cleanly much of quantum physics, and more. In this talk, we aim to present a bestiary of fibre bundles, giving many simple examples that will serve to demonstrate the main uses of fibre bundles in a number of places. There will be one central definition, no real theorems, and lots of pictures for visualisation with the goal being to impart to you a useful intuition of what a fibre bundle is. (Especially for those who haven't heard of it before.)
-slides: https://drive.google.com/file/d/1Er_jughFPXJPqiLwQn1eOfjOtUuKiNC0/view?usp=sharing
+slides: files/2025-08-hdr-stanley-luk-slides.pdf
 ---
 type: hdr
 term: Term 2, 2025
@@ -421,7 +421,7 @@ date: 2025-07-21
 title: Primes in sparse sequences
 speaker: Chip Corrigan (UNSW)
 abstract: We discuss some progress on problems concerning the distribution of primes in sparse sequences.
-slides: https://drive.google.com/file/d/1DFZcKA9pyaLqxJMJbMCH9S379zYj_O18/view?usp=sharing
+slides: files/2025-07-hdr-chip-corrigan-slides.pdf
 ---
 type: hdr
 term: Term 2, 2025
@@ -429,7 +429,7 @@ date: 2025-06-30
 title: Constructing elliptic curves of 'high' rank
 speaker: Blair Butler (USYD)
 abstract: Elliptic curves are a central object of study in number theory. In this talk we introduce their group structure. Perhaps the most explored, yet least understood aspect of elliptic curves is their rank, that is, the number of free generators of the group. In an attempt to construct elliptic curves with higher and higher rank, we are naturally lead to investigate elliptic curves with coefficients defined over function fields, that is, elliptic surfaces.
-slides: https://drive.google.com/file/d/1sccNL3dTGCpYFLjGUTytBzU7uTe7MVza/view?usp=sharing
+slides: files/2025-06-hdr-blair-butler-slides.pdf
 ---
 type: hdr
 term: Term 2, 2025
@@ -437,7 +437,7 @@ date: 2025-06-23
 title: A practical primer in the probabilistic method
 speaker: Nye Taylor (UNSW)
 abstract: Of all the tools in the combinatorialists’ bag of tricks, the probabilistic method is perhaps the most magical. This talk gives a quick introduction via a few short proofs from ‘The Book.’ (“You don't have to believe in God, but you should believe in The Book.”) No prior knowledge is assumed.
-slides: https://drive.google.com/file/d/1NSxHbKuj6NTVIYii0NVeIvah2kCkxjrN/view?usp=sharing
+slides: files/2025-06-hdr-nye-taylor-slides.pdf
 ---
 type: hdr
 term: Term 2, 2025
@@ -445,7 +445,7 @@ date: 2025-06-16
 title: Ribbon Categories and Reshetikhin-Turaev Invariants
 speaker: [Thomas Dunmore](https://8426thmy.github.io/) (UNSW)
 abstract: In the late 80's, Witten constructed a family of invariants of knots and 3-manifolds from special kinds of topological quantum field theories. Among these invariants were the then recently-discovered Jones polynomial and its generalizations. Shortly afterwards, Reshetikhin and Turaev offered a more mathematical formulation of Witten's construction in terms of ribbon graphs coloured by representations of quantum groups. The aim of this talk is to explain Reshetikhin and Turaev's diagrammatic approach with classical vector spaces as the running example. Given time, the Jones polynomial may make an appearance at the end.
-slides: https://drive.google.com/file/d/1Erlhme-4YrleTMY5lMinSU7D-3prO-lp/view?usp=sharing
+slides: files/2025-06-hdr-thomas-dunmore-slides.pdf
 ---
 type: hdr
 term: Term 2, 2025
@@ -460,7 +460,7 @@ date: 2025-04-14
 title: Geometric flows - the pretty picture
 speaker: [Patrick Donovan](https://sites.google.com/view/patrick-donovan/home) (UNSW)
 abstract: Differential geometry is the study of the geometry of smooth spaces. It is a rich area of mathematics, dating back to at least the time of ancient Greek mathematics, revitalised through the invention of calculus and reformulated in terms of intrinsic geometry through the foundational work of Gauss and Riemann. A modern focus on differential geometry is geometric analysis - the study of the intimate relationship between the geometry and topology of a space and the solutions to partial differential equations over that space. In the twenty-first century, the most success within geometric analysis, and differential geometry more generally, has been via the analysis of geometric flows. By flowing the geometry of a space in a natural way, many deep results are achievable. We shall see an introduction to, and intuition of, the Ricci flow on surfaces and how it generalises to higher dimensions. This allows us to see a very coarse overview of the proof of the crowning jewel of geometric analysis in the last 25 years - the resolution to the Poincare conjecture and more general Thurston's geometrization conjecture.
-slides: https://drive.google.com/file/d/1WtgGDbfpRNbogXAtrMZyBGFd-TqUm0DM/view?usp=sharing
+slides: files/2025-04-hdr-patrick-donovan-slides.pdf
 ---
 type: hdr
 term: Term 1, 2025
@@ -468,7 +468,7 @@ date: 2025-04-07
 title: The Banach-Tarski paradox and amenability
 speaker: [Daniel Dunmore](https://delphinoid.github.io/index.html) (UNSW)
 abstract: The Banach-Tarski paradox is a well-known result from set-theoretic geometry, being one of the more bizarre mathematical curiosities of the last century or so. Acting as a stepping stone between the paradoxes of Hausdorff and von Neumann, it tells us that any closed ball in three dimensional space can be decomposed into two exact copies of itself using only finitely many rotations and translations. In this talk, I would like to give an overview of this famous result, as well as - if time permits - its surprising connections to ergodic theory, operator algebras and algebraic topology via the notion of amenability.
-slides: https://drive.google.com/file/d/18Lwt3on0rd9lvlYas9E_ac73X5vMOEHO/view?usp=sharing
+slides: files/2025-04-hdr-daniel-dunmore-slides.pdf
 ---
 type: hdr
 term: Term 1, 2025
@@ -484,7 +484,7 @@ date: 2025-03-17
 title: A tour of social choice theory
 speaker: [Aaron Manning](https://aaronmanning.net/) (UNSW)
 abstract: Social choice theory is a branch of economics concerned with the ways in which a group of individuals can make a collective decision, such as in an election. In the 1950s, interest in social choice theory amongst mathematicians grew, leading to proofs of some unexpected and sometimes unfortunate truths about our ability to run the ideal election. This talk is a tour of some of the major results in social choice theory, the formalisms and proofs of which are of a set theoretic and combinatorial flavour. No specific domain knowledge will be assumed.
-slides: https://drive.google.com/file/d/1LLQY-NK-OSJCba6BtbW-QZfI2LMVmOXX/view?usp=sharing
+slides: files/2025-03-hdr-aaron-manning-slides.pdf
 ---
 type: hdr
 term: Term 1, 2025
@@ -492,7 +492,7 @@ date: 2025-03-10
 title: Jones technology and applications
 speaker: [Ryan Seelig](https://sites.google.com/view/ryanseelig/) (UNSW)
 abstract: We continue to explore the work of fields medallist Vaughan Jones. This time, we will start from quantum field theory and end up rebooting knot theory using Richard Thompson's group F instead of the braid groups. Minimal knowledge will be assumed. All are welcome.
-slides: https://drive.google.com/file/d/1BtNB6-_505h_uzm8KxkA2F06bllZYeTM/view?usp=sharing
+slides: files/2025-03-hdr-ryan-seelig-slides.pdf
 ---
 type: hdr
 term: Term 1, 2025
