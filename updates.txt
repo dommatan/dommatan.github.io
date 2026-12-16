@@ -193,7 +193,6 @@ about: Completed under the supervision of Prof. Daniel Chan.
 ---
 type: conference
 date: 2027-01-18
-when: 18–29 Jan 2027
 title: SMRI Summer School 2027 “Rigidity, Geometry, Dynamics”, University of Sydney: course *Algebraic geometry from a topological viewpoint* (Benson Farb)
 link: https://mathematical-research-institute.sydney.edu.au/smri-summer-school-2027/
 ---
