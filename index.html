@@ -194,7 +194,8 @@
   /* footer */
   .foot{text-align:center;margin-top:22px}
   .counter{margin-top:16px;font:13px "Courier New",monospace;color:#cfd8ff}
-  .counter #cnt{padding:0;margin:0;background:none;border:0}
+  .counter #cnt{padding:0;margin:0;background:none;border:0;white-space:nowrap;display:inline-block}
+  @media (max-width:520px){.counter #cnt span{font-size:12px;padding:1px 2px;margin:0}}
   .counter #cnt span{display:inline-block;background:#000;color:#39ff14;padding:1px 4px;margin:0 1px;font:bold 16px "Courier New",monospace;border:1px solid #777}
   .tiny{margin-top:8px;font:12px Verdana,Arial,sans-serif;color:#aab4ff}
   hr.groove{border:0;border-top:2px groove #8080ff;margin:22px 0 0}
@@ -563,7 +564,16 @@
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", go); else go();
 
   const roll = () => {
-    const n = 1 + Math.floor(Math.random() * 10000000);
+    // a uniformly random prime between 1 and 10^12: draw random integers until one is prime
+    const isPrime = m => {
+      if (m < 2) return false;
+      if (m % 2 === 0) return m === 2;
+      if (m % 3 === 0) return m === 3;
+      for (let d = 5; d * d <= m; d += 6) if (m % d === 0 || m % (d + 2) === 0) return false;
+      return true;
+    };
+    let n;
+    do { n = 1 + Math.floor(Math.random() * 1e12); } while (!isPrime(n));
     document.getElementById("cnt").innerHTML = String(n).split("").map(d => `<span>${d}</span>`).join("");
   };
   roll();
