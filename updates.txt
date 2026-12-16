@@ -529,7 +529,7 @@ date: 2026-11-10
 title: Classification of two-dimensional minimal models
 speaker: Junjie Chen
 abstract: Follow up from Dom's talk, we know the "best" model in each birational class is either a minimal model or a Mori fiber space, in this talk, I will introduce the classification theory of minimal models. I will start by reviewing some cohomological tools, including the Riemann-Roch, Serre Duality, and the adjunction formula, then we talk about Kodaira dimension $\kappa$ and the Iitaka fibration. For $\kappa=0$ case, they can be classified into four main classes: K3 surfaces, Enrique surfaces, abelian surfaces and bielliptic surfaces. For $\kappa=1$ case, we will prove they are elliptic fibrations. For $\kappa=2$ case, they are surfaces of general type, we will describe the configuration of the exceptional curves and their connection with ADE Dynkin diagrams. In this talk, we will mainly focus on the $\kappa>0$ case.
-notes: https://drive.google.com/file/d/1k1WHrUhSpMTlRo6YvnFPXCZ-ycaKehzH/view?usp=sharing
+notes: files/2026-11-mmp-chen-classification-of-minimal-surfaces-notes.pdf
 ---
 type: mmp
 term: Term 3, 2026
