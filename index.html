@@ -1,0 +1,868 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dominic Matan – Mathematics, UNSW Sydney</title>
+<meta name="description" content="Dominic Matan is a PhD student in pure mathematics at UNSW Sydney, working in noncommutative algebraic geometry: the birational geometry of orders on surfaces, the minimal model program and the Sarkisov program.">
+<meta name="author" content="Dominic Matan">
+<link rel="canonical" href="https://dommatan.github.io/">
+<meta property="og:title" content="Dominic Matan – Mathematics, UNSW Sydney">
+<meta property="og:description" content="PhD student in pure mathematics at UNSW Sydney: noncommutative algebraic geometry, orders on surfaces, the minimal model program and the Sarkisov program.">
+<meta property="og:url" content="https://dommatan.github.io/">
+<meta property="og:type" content="profile">
+<meta property="og:image" content="https://dommatan.github.io/img/photo.jpg">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Dominic Matan","alternateName":"Dominic S. Matan","url":"https://dommatan.github.io/","image":"https://dommatan.github.io/img/photo.jpg","jobTitle":"PhD student in pure mathematics","affiliation":{"@type":"CollegeOrUniversity","name":"UNSW Sydney"},"email":"mailto:d.matan@unsw.edu.au","knowsAbout":["Algebraic geometry","Noncommutative algebra","Birational geometry","Minimal model program","Sarkisov program","Brauer groups"],"sameAs":["https://sites.google.com/view/dominic-matan/home","https://github.com/dommatan"]}
+</script>
+<meta name="claude:search" content="A personal academic homepage for a mathematics PhD student, made in a late-1990s early-internet style. A twinkling starfield background, a chrome WordArt title, spinning Clebsch cubic surfaces with their 27 lines, a scrolling marquee, and Windows 95 style windows for navigation and pages on research, talks, seminars, undergraduates, outreach and contact details. Also called a retro homepage, Geocities-style site or old-school academic page.">
+<style>
+  html,body{margin:0}
+  body{background:#0c0830 url("img/stars.gif") repeat;color:#fff;font:16px/1.4 "Times New Roman",Times,"Liberation Serif",serif}
+  #wrap{max-width:900px;margin:0 auto;padding:18px 10px 40px}
+  @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important}}
+
+  /* header */
+  .head{display:flex;align-items:center;justify-content:center;gap:18px;flex-wrap:wrap;text-align:center}
+  .head img{width:110px;height:110px;border-radius:50%}
+  .wordart{margin:0;font:900 italic clamp(40px,8vw,68px)/1 "Arial Black","Impact","Arial",sans-serif;letter-spacing:1px;
+    background:linear-gradient(180deg,#fff 0%,#ffe36b 22%,#ff7a00 48%,#d4006e 52%,#7a2cff 78%,#c9f2ff 100%);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+    -webkit-text-stroke:1.5px #1a0050;filter:drop-shadow(4px 4px 0 #000) drop-shadow(0 0 10px rgba(120,160,255,.6));
+    transform:skewX(-6deg) perspective(400px) rotateX(12deg)}
+  .sub{margin:8px 0 0;font:bold 19px "Comic Sans MS","Comic Sans","Chalkboard SE",cursive;color:#7dfcff;text-shadow:2px 2px 0 #000}
+  .rainbow{display:block;width:100%;height:6px;margin:14px 0 8px}
+  .marq{overflow:hidden;white-space:nowrap;background:#000;border:2px inset #888;padding:3px 0}
+  .marq span{display:inline-block;padding-left:100%;animation:marq 26s linear infinite;font:bold 15px "Courier New",monospace;color:#39ff14}
+  @keyframes marq{to{transform:translateX(-100%)}}
+  .blink{animation:blink 1s steps(1) infinite}
+  @keyframes blink{50%{visibility:hidden}}
+
+  /* layout */
+  .cols{display:grid;grid-template-columns:200px minmax(0,1fr);gap:16px;margin-top:14px;align-items:start}
+  @media (max-width:700px){.cols{grid-template-columns:minmax(0,1fr)}.cols .nav{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr))}.head img+div+img{display:none}.head img{width:80px;height:80px}}
+
+  /* windows 95 windows */
+  .win{background:#c0c0c0;border:2px solid;border-color:#fff #404040 #404040 #fff;box-shadow:1px 1px 0 #000,4px 4px 0 rgba(0,0,0,.5);color:#000}
+  .tb{display:flex;align-items:center;justify-content:space-between;gap:6px;margin:2px;padding:2px 3px 2px 6px;
+    background:linear-gradient(90deg,#000080,#1084d0);color:#fff;font:bold 13px Tahoma,"MS Sans Serif",Arial,sans-serif}
+  .tb .t{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .tb .bs{display:flex;gap:2px;flex:none}
+  .tb .bs a{text-decoration:none;cursor:default;display:inline-block;width:16px;height:14px;background:#c0c0c0;border:1px solid;border-color:#fff #404040 #404040 #fff;
+    color:#000;font:bold 10px/13px Tahoma,Arial,sans-serif;text-align:center;font-style:normal}
+  .tb .bs a:active{border-color:#404040 #fff #fff #404040}
+  .tb .bs a:focus-visible{outline:1px dotted #fff;outline-offset:1px}
+  .menu{font:13px Tahoma,Arial,sans-serif;padding:1px 6px 3px}
+  .menu span{margin-right:12px}
+  .body{margin:3px;background:#fff;border:2px solid;border-color:#404040 #fff #fff #404040;padding:14px 20px 16px;font-size:17px}
+  .body a{color:#0000ee}.body a:visited{color:#551a8b}
+  .status{display:flex;gap:3px;margin:0 3px 3px;font:12px Tahoma,Arial,sans-serif}
+  .status span{flex:1;border:1px solid;border-color:#808080 #fff #fff #808080;padding:1px 5px}
+  .status span:last-child{flex:none}
+
+  /* nav */
+  .nav{padding:8px;display:flex;flex-direction:column;gap:6px}
+  .nav a{display:flex;align-items:center;gap:8px;padding:6px 8px;background:#c0c0c0;color:#000;text-decoration:none;
+    font:bold 13px Tahoma,"MS Sans Serif",Arial,sans-serif;border:2px solid;border-color:#fff #404040 #404040 #fff}
+  .nav a:active,.nav a.cur{border-color:#404040 #fff #fff #404040;background:#d4d4d4}
+  .nav a:focus-visible{outline:1px dotted #000;outline-offset:-5px}
+  .nav img{width:16px;height:16px;flex:none}
+  .side-extra{text-align:center;padding:4px 8px 10px;font:12px Tahoma,Arial,sans-serif}
+  .side-extra img{display:block;margin:4px auto}
+  .badges{display:flex;flex-wrap:wrap;justify-content:center;gap:4px;margin-top:6px}
+  .badge{display:inline-block;width:88px;min-height:31px;padding:2px 3px;font:bold 10px/1.1 Verdana,Arial,sans-serif;color:#fff;border:2px outset #ddd;cursor:pointer;text-align:center}
+  .badge:active{border-style:inset}
+  .badge:focus-visible{outline:1px dotted #000;outline-offset:1px}
+  html.still *, html.still *::before, html.still *::after{animation:none!important}
+  .badge.flash{background:#ffd400!important;color:#000}
+
+  /* page content */
+  .page{display:none}.page.on{display:block}
+  #p-home{display:block}body.routed #p-home:not(.on){display:none}
+  .body h2{display:flex;align-items:center;gap:8px;margin:18px 0 6px;font:bold 19px Arial,Helvetica,sans-serif;color:#000080;border-bottom:2px groove #c0c0c0;padding-bottom:3px}
+  .body h2:first-child{margin-top:0}
+  .body h2::before{content:"";width:14px;height:14px;flex:none;background:url("img/bullet.gif") center/16px no-repeat}
+  .body ul{list-style:none;padding:0;margin:6px 0}
+  .body li{position:relative;padding:3px 0 3px 22px}
+  .body li::before{content:"\25B6";position:absolute;left:2px;top:4px;font-size:11px;color:#c00000}
+  .date{font:bold 15px "Courier New",monospace;color:#c00000}
+  .date:not(:empty)::after{content:"."}
+  .newb{vertical-align:middle;margin-left:6px;width:46px;height:20px}
+  .muted{color:#333;font-size:15px}
+  details.tk{margin:4px 0 2px}
+  details.tk summary{display:inline-block;cursor:pointer;list-style:none;padding:1px 8px 1px 6px;background:#c0c0c0;color:#000;
+    font:bold 12px Tahoma,"MS Sans Serif",Arial,sans-serif;border:2px solid;border-color:#fff #404040 #404040 #fff}
+  details.tk summary::-webkit-details-marker{display:none}
+  details.tk summary::before{content:"[+] ";font-family:"Courier New",monospace}
+  details.tk[open] summary{border-color:#404040 #fff #fff #404040;background:#d4d4d4}
+  details.tk[open] summary::before{content:"[\2212] "}
+  details.tk summary:focus-visible{outline:1px dotted #000;outline-offset:2px}
+  .tkb{margin:6px 0 4px;padding:8px 12px;background:#ffffe8;border:1px dashed #808080;font-size:16px}
+  .tkb p{margin:0 0 6px}.tkb p:last-child{margin:0}
+  .ph{color:#808080;font-style:italic}
+  h3.term{margin:16px 0 4px;padding:3px 8px;font:bold italic 16px Arial,Helvetica,sans-serif;color:#fff;background:linear-gradient(90deg,#000080,#1084d0)}
+  .soon{display:inline-block;margin-left:6px;padding:1px 5px;font:bold 11px Verdana,Arial,sans-serif;color:#fff;background:#c00060;border:2px outset #ff8fc8}
+  .dl{font-weight:bold}
+  .uc{display:flex;gap:16px;align-items:center}
+  .uc img{width:88px;height:88px;flex:none;border:2px solid #000}
+  .photo{float:right;margin:0 0 10px 16px;text-align:center;font:italic 12px Arial,sans-serif;color:#444;max-width:170px}
+  .photo img{display:block;width:170px;height:auto;margin:0 auto;border:3px ridge #c0c0c0}
+  @media (max-width:520px){.photo{float:none;margin:0 auto 12px}}
+  .facts{border-collapse:collapse;width:100%;font-size:16px;margin-top:6px}
+  .facts td{border:1px solid #808080;padding:4px 8px;vertical-align:top}
+  .facts td:first-child{background:#ffffcc;font-weight:bold;width:34%}
+  .wel{font:bold 22px "Comic Sans MS","Comic Sans","Chalkboard SE",cursive;color:#c00060;margin:0 0 6px}
+
+  #p-secret{text-align:center}
+  .secret-h{margin:4px 0 2px;font:900 italic clamp(28px,6vw,44px)/1.05 "Arial Black","Impact",Arial,sans-serif;
+    background:linear-gradient(90deg,#ff004c,#ff9a00,#ffe600,#00d66b,#00a2ff,#8a2be2,#ff004c);background-size:200% 100%;
+    -webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-stroke:1px #000;animation:hue 3s linear infinite}
+  @keyframes hue{to{background-position:200% 0}}
+  .secret-sub{font:bold 15px "Comic Sans MS","Comic Sans","Chalkboard SE",cursive;color:#c00060;margin:0 0 10px}
+  .cvwrap{display:inline-block;max-width:100%;border:4px ridge #c0c0c0;background:#000;line-height:0}
+  #ramcv{width:480px;max-width:100%;aspect-ratio:1;display:block;cursor:crosshair}
+  .resbox{margin:10px auto 0;max-width:520px;min-height:92px;text-align:left;background:#000;color:#39ff14;
+    font:14px/1.45 "Courier New",monospace;border:2px inset #888;padding:8px 12px}
+  .resbox b{color:#fff}
+  .secret-txt{text-align:left;max-width:600px;margin:14px auto 0}
+  .secret-txt .katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+
+  /* ===== professional view ===== */
+  #b-style{position:absolute;top:10px;right:10px;z-index:5;padding:4px 10px;font:bold 12px Tahoma,"MS Sans Serif",Arial,sans-serif;color:#000;background:#c0c0c0;border:2px solid;border-color:#fff #404040 #404040 #fff;cursor:pointer}
+  #b-style:active{border-color:#404040 #fff #fff #404040}
+  #b-style:focus-visible{outline:2px solid #ffd400;outline-offset:2px}
+  .newtxt{display:none}
+  @media (max-width:700px){#b-style{position:static;display:block;margin:8px 8px 0 auto}}
+  html.pro *,html.pro *::before,html.pro *::after{animation:none!important}
+  html.pro .marq span{animation:marq 32s linear infinite!important}
+  @media (prefers-reduced-motion:reduce){html.pro .marq span{animation:none!important;padding-left:0}}
+  html.pro body{background:#fff none!important;color:#000;font:16px/1.4 "Times New Roman",Times,"Liberation Serif",serif}
+  html.pro a{color:#0000ee} html.pro a:visited{color:#551a8b}
+  html.pro #b-style{color:#000;background:#efefef;border:1px solid #767676;border-radius:2px;font:13px Arial,Helvetica,sans-serif;padding:2px 8px}
+  html.pro .head img,html.pro .rainbow,html.pro .deco{display:none}
+  html.pro .wordart{background:none;-webkit-background-clip:border-box;background-clip:border-box;color:#000;-webkit-text-stroke:0;filter:none;transform:none;font:bold 2.2em/1.15 "Times New Roman",Times,"Liberation Serif",serif;letter-spacing:0}
+  html.pro .sub{font:italic 1.1em/1.3 "Times New Roman",Times,"Liberation Serif",serif;color:#000;text-shadow:none}
+  html.pro .marq{margin-top:12px;background:#ffffe0;border:1px solid #999;padding:2px 0}
+  html.pro .marq span{color:#000;font:15px/1.4 "Times New Roman",Times,"Liberation Serif",serif}
+  html.pro .win{background:#fff;color:#000;border:1px solid #999;border-radius:0;box-shadow:none}
+  html.pro aside.win{background:#f2f2f2}
+  html.pro .tb,html.pro .menu,html.pro .status{display:none}
+  html.pro .body{margin:0;padding:14px 20px 18px;background:transparent;border:0;font-size:16px}
+  html.pro .nav{padding:10px 12px;gap:3px}
+  html.pro .nav a{display:block;background:none;border:0;padding:1px 0;color:#0000ee;font:bold 15px Arial,Helvetica,sans-serif;text-decoration:none}
+  html.pro .nav a:hover{text-decoration:underline}
+  html.pro .nav a.cur{color:#000;background:none}
+  html.pro .nav img,html.pro .side-extra > a,html.pro #b-gif,html.pro #b-roll{display:none}
+  html.pro .side-extra{font:14px/1.4 Arial,Helvetica,sans-serif;color:#000;text-align:left;border-top:1px solid #ccc;padding:10px 12px}
+  html.pro .badges{justify-content:flex-start}
+  html.pro .badge{width:auto;min-height:0;padding:1px 8px;color:#000;background:#efefef!important;border:1px solid #767676;border-radius:2px;font:13px Arial,Helvetica,sans-serif}
+  html.pro .badge.flash{background:#efefef!important;color:#060}
+  html.pro .body h2{display:block;margin:20px 0 6px;padding:0;border:0;color:#000;font:bold 1.3em "Times New Roman",Times,"Liberation Serif",serif}
+  html.pro .body h2:first-child{margin-top:0}
+  html.pro .body h2::before{display:none}
+  html.pro .body ul{list-style:disc;padding-left:1.6em}
+  html.pro .body li{padding:2px 0}
+  html.pro .body li::before{display:none}
+  html.pro .date{font:inherit;font-weight:bold;color:#000}
+  html.pro .newb{display:none}
+  html.pro .newtxt{display:inline;margin-left:4px;color:#c00;font:italic bold .85em "Times New Roman",Times,"Liberation Serif",serif}
+  html.pro .soon{background:none;border:0;padding:0;margin-left:4px;color:#c00;font:italic bold .85em "Times New Roman",Times,"Liberation Serif",serif}
+  html.pro .wel{font:bold 1.3em "Times New Roman",Times,"Liberation Serif",serif;color:#000}
+  html.pro .photo{font:italic 13px "Times New Roman",Times,"Liberation Serif",serif;color:#000}
+  html.pro .photo img{border:0}
+  html.pro .facts td{border-color:#999}
+  html.pro .facts td:first-child{background:#f2f2f2}
+  html.pro .uc img{display:none}
+  html.pro details.tk{margin:0}
+  html.pro details.tk summary{display:inline;background:none;border:0;padding:0;color:#0000ee;font:inherit;font-size:.95em;text-decoration:underline;cursor:pointer}
+  html.pro details.tk summary::before{content:"["}
+  html.pro details.tk summary::after{content:"]";display:inline-block;text-decoration:none}
+  html.pro details.tk[open] summary::before{content:"["}
+  html.pro .tkb{margin:4px 0 8px 1em;padding:0 0 0 10px;background:none;border:0;border-left:2px solid #ccc;font-size:.95em}
+  html.pro .dl{font-weight:normal}
+  html.pro .emo{display:none}
+  html.pro h3.term{margin:16px 0 4px;padding:0;background:none;color:#000;font:bold 1.1em "Times New Roman",Times,"Liberation Serif",serif}
+  html.pro .muted,html.pro .ph{color:#444}
+  html.pro hr.groove,html.pro .foot{display:none}
+  .crem{float:right;width:288px;margin:0 0 12px 16px;text-align:center}
+  #cremcv{display:block;width:280px;height:280px;border:3px ridge #c0c0c0;background:#05031a;touch-action:none;cursor:grab}
+  .crembar{display:flex;gap:6px;justify-content:center;margin-top:6px}
+  #crem-msg{min-height:1.3em;margin-top:4px;font:bold 13px "Courier New",monospace;color:#000080}
+  .cremcap{font:italic 12px/1.35 Arial,sans-serif;color:#444}
+  @media (max-width:560px){.crem{float:none;margin:0 auto 12px}}
+  html.pro .crem{display:none}
+  /* footer */
+  .foot{text-align:center;margin-top:22px}
+  .counter{margin-top:16px;font:13px "Courier New",monospace;color:#cfd8ff}
+  .counter #cnt{padding:0;margin:0;background:none;border:0}
+  .counter #cnt span{display:inline-block;background:#000;color:#39ff14;padding:1px 4px;margin:0 1px;font:bold 16px "Courier New",monospace;border:1px solid #777}
+  .tiny{margin-top:8px;font:12px Verdana,Arial,sans-serif;color:#aab4ff}
+  hr.groove{border:0;border-top:2px groove #8080ff;margin:22px 0 0}
+</style>
+</head>
+<body>
+<button type="button" id="b-style" aria-pressed="false">👔 PROFESSIONAL VIEW</button>
+<div id="wrap">
+
+  <div class="head">
+    <img src="img/clebschL.gif" alt="The Clebsch diagonal cubic surface with its 27 lines, spinning" title="Cubic surfaces and their 27 lines (my Honours talk, 2023)">
+    <div>
+      <h1 class="wordart">Dominic Matan</h1>
+      <p class="sub"><span class="deco">~*~ </span>Noncommutative Birational Geometry<span class="deco"> ~*~</span></p>
+    </div>
+    <img src="img/clebschR.gif" alt="">
+  </div>
+
+  <img class="rainbow" src="img/rainbow.gif" alt="">
+  <div class="marq"><span>*** WELCOME TO MY HOME PAGE!!! *** NEW TALK: The Sarkisov program for mildly noncommutative surfaces (Algebra Down Under &amp; AustMS 2026) *** MMP learning seminar now running *** HDR Seminar: odd-week Mondays, 11am, H13-4082, BBQ after *** Undergraduate reading group coming soon *** Student algebra seminar running!! All welcome! ***</span></div>
+
+  <div class="cols">
+    <aside class="win">
+      <div class="tb"><span class="t">Navigator</span><span class="bs"><a class="sb" href="#secret" title="Minimise">_</a><a class="sb" href="#secret" title="Close">×</a></span></div>
+      <nav class="nav" id="nav">
+        <a href="#home"><img src="img/bullet.gif" alt="">Home</a>
+        <a href="#research"><img src="img/bullet.gif" alt="">Research &amp; Writings</a>
+        <a href="#talks"><img src="img/bullet.gif" alt="">Talks &amp; Conferences</a>
+        <a href="#hdr"><img src="img/bullet.gif" alt="">HDR Seminar</a>
+        <a href="#mmp"><img src="img/bullet.gif" alt="">MMP Seminar</a>
+        <a href="#sas"><img src="img/bullet.gif" alt="">Student Algebra Seminar</a>
+        <a href="#undergrads"><img src="img/bullet.gif" alt="">For Undergraduates</a>
+        <a href="#outreach"><img src="img/bullet.gif" alt="">Outreach &amp; Engagement</a>
+        <a href="#contact"><img src="img/bullet.gif" alt="">Contact</a>
+      </nav>
+      <div class="side-extra">
+        <a href="#contact"><img src="img/mail.gif" alt="E-mail" width="64" height="52"></a>
+        d.matan@unsw.edu.au
+        <div class="badges">
+          <button type="button" class="badge" id="b-mail" style="background:#00007a"><span class="emo">📧 </span>COPY<span class="nl"> </span>E-MAIL</button>
+          <button type="button" class="badge" id="b-gif" style="background:#7a0000">⏸ STOP THE<span class="nl"> </span>GIFs</button>
+          <button type="button" class="badge" id="b-roll" style="background:#007a00">🎲 REROLL<span class="nl"> </span>VISITOR</button>
+        </div>
+      </div>
+    </aside>
+
+    <main class="win">
+      <div class="tb"><span class="t" id="wintitle">C:\HOMEPAGE\INDEX.HTM</span><span class="bs"><a class="sb" href="#secret" title="Minimise">_</a><a class="sb" href="#secret" title="Maximise">□</a><a class="sb" href="#secret" title="Close">×</a></span></div>
+      <div class="menu"><span><u>F</u>ile</span><span><u>E</u>dit</span><span><u>V</u>iew</span><span><u>G</u>o</span><span><u>B</u>ookmarks</span><span><u>H</u>elp</span></div>
+      <div class="body">
+        <div class="page" id="p-home">
+  <div class="photo"><img src="img/photo.jpg" alt="Dominic Matan" width="170" height="206">Dominic Matan</div>
+  <p class="wel">Welcome to my home page!</p>
+  <p>I am a PhD student in pure mathematics and a tutor at the School of Mathematics and Statistics, <b>UNSW Sydney</b>, supervised by <a href="https://web.maths.unsw.edu.au/~danielch/" target="_blank" rel="noopener">Prof. Daniel Chan</a> (primary) and <a href="https://web.maths.unsw.edu.au/~btaji/" target="_blank" rel="noopener">Dr. Behrouz Taji</a> (secondary).</p>
+  <p>I work in algebra and noncommutative algebraic geometry. Right now I study the <b>birational geometry of orders on surfaces</b>. Orders are noncommutative integral models of central simple algebras, in much the same way that rings of integers are integral models of number fields and varieties are integral models of function fields. I am also interested generally in birational geometry, the minimal model program and the Sarkisov program, and their noncommutative analogues. More on my <a href="#research">research</a> page.</p>
+  <h2 style="clear:both">Latest News</h2>
+  <ul id="newslist"><li class="muted">Loading news&hellip;</li></ul>
+  <h2>Quick Facts</h2>
+  <table class="facts">
+    <tr><td>Name</td><td>Dominic S. Matan</td></tr>
+    <tr><td>Position</td><td>PhD student &amp; tutor, UNSW Sydney</td></tr>
+    <tr><td>Research</td><td>Orders on surfaces, Brauer groups, the MMP and the Sarkisov program</td></tr>
+    <tr><td>Office</td><td>Anita B. Lawrence Centre H13-4081</td></tr>
+    <tr><td>E-mail</td><td>d.matan@unsw.edu.au</td></tr>
+  </table>
+</div>
+<div class="page" id="p-research">
+  <h2 style="font-size:24px">Research &amp; Writings</h2>
+  <div class="crem">
+    <canvas id="cremcv" width="280" height="280" aria-label="Interactive picture of plane curves and three draggable points"></canvas>
+    <div class="crembar"><button type="button" class="badge" id="crem-go" style="background:#7a0000">CREMONA!</button><button type="button" class="badge" id="crem-reset" style="background:#00007a">RESET</button></div>
+    <div id="crem-msg" aria-live="polite"></div>
+    <div class="cremcap">Drag the three white points (they snap onto Ram(α) and its singular points), then press CREMONA! to push the Brauer class α forward along the quadratic transformation centred at them. The picture shows the ramification of the new class; ◆ marks the branch points of its residues.</div>
+  </div>
+  <p style="margin-top:0">I work where algebraic geometry meets noncommutative algebra. My current focus is the birational geometry of orders on surfaces, equivalently of Brauer pairs (S, α): a surface together with a Brauer class on its function field.</p>
+  <h2>Thesis</h2>
+  <p style="margin:4px 0">My thesis develops a Sarkisov program for terminal orders on surfaces. For an overview, see the abstracts of my <a href="#talks">talks</a>, for example <i>The Sarkisov program for mildly noncommutative surfaces</i>.</p>
+  <h2>Papers</h2>
+  <ul><li>Thesis work on the Sarkisov program for terminal orders on surfaces: write-up in progress.</li></ul>
+  <h2>Notes &amp; Writings</h2>
+  <ul data-type="writing"></ul>
+  <p class="muted">Found an error? Please e-mail me. I also have typed notes and problem set solutions for some UNSW pure maths courses, available on request.</p>
+  <h2>Recommended Reading on Orders</h2>
+  <ul><li>D. Chan, <a href="https://web.maths.unsw.edu.au/~danielch/Lect_Orders.pdf" target="_blank" rel="noopener">Lectures on orders</a> (PDF)</li><li>M. Artin and A. J. de Jong, <a href="https://dept.math.lsa.umich.edu/courses/711/ordersms-num.pdf" target="_blank" rel="noopener">Stable orders over surfaces</a> (PDF). A newer version by D. Chan and M. Lieblich is available by email on request.</li></ul>
+</div>
+<div class="page" id="p-talks">
+  <h2 style="font-size:24px">Talks &amp; Conferences</h2>
+  <h2>Talks</h2>
+  <ul data-type="talk"></ul>
+  <h2>Conferences &amp; Workshops Attended</h2>
+  <ul data-type="conference"></ul>
+</div>
+<div class="page" id="p-hdr">
+  <h2 style="font-size:24px">UNSW Maths &amp; Stats HDR Seminar</h2>
+  <p style="margin-top:0">A seminar where PhD and Masters students (and possibly Honours students) give 30-minute talks on mathematics they find interesting, pitched at a general audience. Speaking is optional! Co-founded with Joseph Baine and organised with Nathan Todd.</p>
+  <table class="facts">
+    <tr><td>When</td><td>11am–1pm, odd-week Mondays during term</td></tr>
+    <tr><td>Where</td><td>H13-4082, UNSW Sydney</td></tr>
+    <tr><td>Afterwards</td><td>BBQ / sausage sizzle (vegetarian options), weather permitting <span class="blink emo">🌭</span></td></tr>
+    <tr><td>Join</td><td><a href="https://docs.google.com/forms/d/e/1FAIpQLSdF6DMSjhdRynQMa0oFjuMRWYG6tzSk4fAfP5J_0g9Mhp9_pw/viewform" target="_blank" rel="noopener">Mailing list &amp; speaker sign-up form</a></td></tr>
+  </table>
+  <h2>Talks</h2>
+  <div data-seminar="hdr"><p class="muted">Loading talks&hellip;</p></div>
+</div>
+<div class="page" id="p-mmp">
+  <h2 style="font-size:24px">Minimal Model Program Seminar</h2>
+  <p style="margin-top:0">A learning seminar on the minimal model program, run with Behrouz Taji, Chris Zeng and Junjie Chen. Started 27 October 2026, roughly fortnightly, in H13-4082. Ask to join the mailing list!</p>
+  <h2>Talks</h2>
+  <div data-seminar="mmp"><p class="muted">Loading talks&hellip;</p></div>
+  <h2>Planned Topics</h2>
+  <ul><li>Cone and contraction theorems for surfaces</li><li>Classification of surfaces without (−1)-curves</li><li>Iitaka fibration and Kodaira dimension</li><li>Abundance for surfaces</li><li>Singularities of the MMP</li><li>Nonvanishing, rationality and basepoint-free theorems</li></ul>
+  <h2>References</h2>
+  <ul><li>J. Kollár and S. Mori, <i>Birational geometry of algebraic varieties</i></li><li>B. Hassett, <i>Rational surfaces over nonclosed fields</i></li></ul>
+
+</div>
+<div class="page" id="p-sas">
+  <h2 style="font-size:24px">UNSW Student Algebra Seminar</h2>
+  <p style="margin-top:0">A student-run algebra seminar that I co-organise with Jacques du Plooy, and occasionally speak at. In October 2026 I gave the elementary introductory talk <i>What is a curve?</i></p>
+  <p><a href="https://sites.google.com/view/unsw-student-algebra-seminar/home" target="_blank" rel="noopener">&raquo; Visit the Student Algebra Seminar home page &laquo;</a></p>
+</div>
+<div class="page" id="p-undergrads">
+  <h2 style="font-size:24px">For Undergraduates</h2>
+  <h2>Reading Group</h2>
+  <div class="uc"><img src="img/construction.gif" alt="Under blowing-up">
+    <div>I am planning an informal reading group for advanced undergraduates, with topics drawn from algebra, number theory, topology and algebraic geometry. Details will be announced here. <span class="blink" style="color:#e8005a;font-weight:bold">Coming soon!</span></div></div>
+  <h2>Thinking about Honours or a PhD?</h2>
+  <p style="margin:4px 0">Come along to the <a href="#hdr">HDR Seminar</a> or the <a href="#sas">Student Algebra Seminar</a> to see what research students get up to. I have also spoken on the Honours information session panel, and I'm happy to chat by e-mail.</p>
+  <h2>Teaching</h2>
+  <ul data-type="teaching"></ul>
+</div>
+<div class="page" id="p-outreach">
+  <h2 style="font-size:24px">Outreach &amp; Engagement</h2>
+  <h2>Current Roles</h2>
+  <ul><li>UNSW Mathematics and Statistics HDR Representative (since T1 2025)</li><li>Founder and organiser of the UNSW PhD/Masters (<a href="#hdr">HDR</a>) Seminar, with Nathan Todd (since T1 2025)</li><li>Joint organiser of the <a href="#mmp">MMP learning seminar</a> and the <a href="#sas">Student Algebra Seminar</a> (since T3 2025)</li><li>School social committee member (since T1 2025)</li></ul>
+  <h2>Activities</h2>
+  <ul data-type="activity"></ul>
+</div>
+<div class="page" id="p-contact">
+  <h2 style="font-size:24px">Contact</h2>
+  <div class="uc"><img src="img/mail.gif" alt="" style="width:64px;height:52px;border:0">
+    <div><b>Dominic S. Matan</b><br>
+    Office: Anita B. Lawrence Centre H13-4081<br>
+    School of Mathematics and Statistics<br>
+    University of New South Wales<br>
+    Sydney NSW 2052, AUSTRALIA<br><br>
+    E-mail: <a href="mailto:d.matan@unsw.edu.au">d.matan@unsw.edu.au</a></div></div>
+  <p class="muted" style="margin-top:16px">Want to speak at or attend the HDR Seminar? Use the <a href="https://docs.google.com/forms/d/e/1FAIpQLSdF6DMSjhdRynQMa0oFjuMRWYG6tzSk4fAfP5J_0g9Mhp9_pw/viewform" target="_blank" rel="noopener">sign-up form</a>.</p>
+</div>
+<div class="page" id="p-secret">
+  <p class="secret-h">You found a secret!</p>
+  <p class="secret-sub"><span class="blink">★</span> Congratulations, you clicked a fake window button <span class="blink">★</span></p>
+  <div class="cvwrap"><canvas id="ramcv" width="480" height="480" aria-label="Animated picture of the ramification of the quaternion algebra (x, y) on the projective plane"></canvas></div>
+  <div class="resbox" id="resbox" aria-live="polite">Loading ramification data&hellip;</div>
+  <div class="secret-txt">
+    <p>Here is the quaternion algebra $\alpha = (x, y)_2$ over $K = \mathbb{C}(x, y) = \mathbb{C}(\mathbb{P}^2)$, with $x = X/Z$, $y = Y/Z$. It ramifies on the triangle of lines $XYZ = 0$. Along each line $C$, its residue $\partial_C(\alpha) \in H^1(\mathbb{C}(C), \mathbb{Q}/\mathbb{Z})$ is a double cover of $C$, branched at the two nodes of the triangle that lie on $C$:</p>
+    <p style="text-align:center">$\partial_{X=0}(\alpha) = [Y/Z]$, &nbsp; $\partial_{Y=0}(\alpha) = [X/Z]$, &nbsp; $\partial_{Z=0}(\alpha) = [Y/X]$.</p>
+    <p>The picture is a cartoon of $\mathbb{P}^2(\mathbb{R})$ as a disc with antipodal boundary points identified, so the boundary circle is the line at infinity $Z = 0$. Each pair of twisting strands is a residue double cover. Its two sheets come together at the nodes, which are the branch points. The Artin–Mumford sequence</p>
+    $$0 \to \operatorname{Br}(\mathbb{P}^2) \to \operatorname{Br}(K) \xrightarrow{\ \partial\ } \bigoplus_{C} H^1(\mathbb{C}(C), \mathbb{Q}/\mathbb{Z}) \to \bigoplus_{p} \mu^{-1} \to \mu^{-1} \to 0$$
+    <p>and $\operatorname{Br}(\mathbb{P}^2) = 0$ together say that $\alpha$ is completely determined by this picture. Hover over (or tap) a line to read off its residue.</p>
+    <p class="muted" style="text-align:center">Click any <b>×</b>, <b>_</b> or <b>□</b> to escape.</p>
+  </div>
+<script>
+{
+  const cv = document.getElementById("ramcv"), ctx = cv.getContext("2d"), box = document.getElementById("resbox");
+  const curves = [
+    { name: "X = 0", col: "#ff3b5c", res: "Y/Z", nodes: "[0:0:1] and [0:1:0]" },
+    { name: "Y = 0", col: "#2de2ff", res: "X/Z", nodes: "[0:0:1] and [1:0:0]" },
+    { name: "Z = 0  (line at infinity)", col: "#ffd400", res: "Y/X", nodes: "[1:0:0] and [0:1:0]" },
+  ];
+  let W = 480, run = false, t0 = performance.now(), hover = -1, raf = 0;
+  const size = () => {
+    const d = Math.min(window.devicePixelRatio || 1, 2), w = cv.clientWidth || 480;
+    cv.width = Math.round(w * d); cv.height = Math.round(w * d); W = w;
+    ctx.setTransform(d, 0, 0, d, 0, 0);
+  };
+  const strand = (pts, col, alpha, wdt) => {
+    ctx.beginPath(); pts.forEach(([x, y], i) => i ? ctx.lineTo(x, y) : ctx.moveTo(x, y));
+    ctx.strokeStyle = col; ctx.globalAlpha = alpha; ctx.lineWidth = wdt; ctx.stroke(); ctx.globalAlpha = 1;
+  };
+  const draw = (now) => {
+    const T = (now - t0) / 1000, c = W / 2, R = W * 0.40, A = W * 0.045;
+    ctx.fillStyle = "#05031a"; ctx.fillRect(0, 0, W, W);
+    // twinkly background
+    for (let i = 0; i < 60; i++) {
+      const x = (i * 97.3) % W, y = (i * 57.9 + i * i) % W, b = 0.3 + 0.7 * Math.abs(Math.sin(T * 1.3 + i));
+      ctx.fillStyle = `rgba(255,255,255,${b * 0.6})`; ctx.fillRect(x, y, 1.5, 1.5);
+    }
+    // disc
+    const g = ctx.createRadialGradient(c, c, R * 0.1, c, c, R);
+    g.addColorStop(0, "#1b1460"); g.addColorStop(1, "#0c0838");
+    ctx.fillStyle = g; ctx.beginPath(); ctx.arc(c, c, R, 0, 2 * Math.PI); ctx.fill();
+    const auto = Math.floor(T / 3.2) % 3, act = hover >= 0 ? hover : auto;
+    const N = 160;
+    // each curve: base path + two sheets of the residue cover
+    for (let k = 0; k < 3; k++) {
+      const on = k === act, cc = curves[k].col, base = [], s1 = [], s2 = [];
+      for (let i = 0; i <= N; i++) {
+        let px, py, nx, ny, amp;
+        if (k < 2) {                       // diameters, t in [-1,1]; branch points at t = 0 and t = ±1 (identified)
+          const t = -1 + 2 * i / N;
+          if (k === 0) { px = c; py = c - t * R; nx = 1; ny = 0; } else { px = c + t * R; py = c; nx = 0; ny = 1; }
+          amp = Math.abs(Math.sin(Math.PI * t));
+        } else {                            // boundary circle; branch points at angles 0, pi/2, pi, 3pi/2
+          const th = 2 * Math.PI * i / N;
+          px = c + R * Math.cos(th); py = c + R * Math.sin(th); nx = Math.cos(th); ny = Math.sin(th);
+          amp = Math.abs(Math.sin(2 * th));
+        }
+        const ph = 2.2 * T + k * 2.1, off = A * amp * Math.cos(ph) * (on ? 1.35 : 0.8);
+        base.push([px, py]); s1.push([px + nx * off, py + ny * off]); s2.push([px - nx * off, py - ny * off]);
+      }
+      const front = Math.sin(2.2 * T + k * 2.1) > 0;
+      strand(base, cc, on ? 0.35 : 0.18, 1.5);
+      ctx.shadowColor = cc; ctx.shadowBlur = on ? 14 : 4;
+      strand(front ? s2 : s1, cc, on ? 0.45 : 0.25, on ? 2 : 1.2);
+      strand(front ? s1 : s2, on ? "#ffffff" : cc, on ? 1 : 0.6, on ? 3 : 1.6);
+      ctx.shadowBlur = 0;
+    }
+    // nodes (branch points), boundary ones drawn as antipodal pairs
+    const nodes = [[c, c, [0, 1]], [c, c - R, [0, 2]], [c, c + R, [0, 2]], [c - R, c, [1, 2]], [c + R, c, [1, 2]]];
+    nodes.forEach(([x, y, ks], i) => {
+      const lit = ks.includes(act), r = (lit ? 6 : 4) + 1.5 * Math.sin(T * 5 + i);
+      ctx.beginPath(); ctx.arc(x, y, r, 0, 2 * Math.PI);
+      ctx.fillStyle = lit ? "#ffffff" : "#bbbbff"; ctx.shadowColor = "#fff"; ctx.shadowBlur = lit ? 18 : 6; ctx.fill(); ctx.shadowBlur = 0;
+    });
+    // labels
+    ctx.font = `bold ${Math.round(W / 30)}px "Courier New", monospace`; ctx.textAlign = "center";
+    ctx.fillStyle = curves[0].col; ctx.fillText("X=0", c + W * 0.06, c - R * 0.55);
+    ctx.fillStyle = curves[1].col; ctx.fillText("Y=0", c + R * 0.55, c - W * 0.035);
+    ctx.fillStyle = curves[2].col; ctx.fillText("Z=0", c + R * 0.78, c - R * 0.78);
+    ctx.fillStyle = "#ffffff"; ctx.globalAlpha = 0.75; ctx.font = `${Math.round(W / 38)}px "Courier New", monospace`;
+    ctx.fillText("Ram(α) = {XYZ = 0}  ⊂  ℙ²", c, W - W * 0.035); ctx.globalAlpha = 1;
+    // readout
+    if (box.dataset.k !== String(act)) {
+      const cu = curves[act];
+      box.dataset.k = String(act);
+      box.innerHTML = `<b>&gt; RAMIFICATION CURVE:</b> ${cu.name}<br><b>&gt; RESIDUE:</b> ∂(α) = [${cu.res}] ∈ ℂ(C)<sup>×</sup>/ℂ(C)<sup>×2</sup><br>` +
+        `<b>&gt; RESIDUE COVER:</b> double cover of C ≅ ℙ¹, branched at ${cu.nodes}<span class="blink">_</span>`;
+    }
+    if (run) raf = requestAnimationFrame(draw);
+  };
+  const pick = (ev) => {
+    const r = cv.getBoundingClientRect(), x = ev.clientX - r.left, y = ev.clientY - r.top, c = W / 2, R = W * 0.40, tol = W * 0.05;
+    const dr = Math.hypot(x - c, y - c);
+    const d = [Math.abs(x - c) + (dr > R + tol ? 1e9 : 0), Math.abs(y - c) + (dr > R + tol ? 1e9 : 0), Math.abs(dr - R)];
+    const m = Math.min(...d);
+    hover = m < tol ? d.indexOf(m) : -1;
+  };
+  cv.addEventListener("pointermove", pick);
+  cv.addEventListener("pointerdown", pick);
+  cv.addEventListener("pointerleave", () => { hover = -1; });
+  window.addEventListener("resize", () => { if (run) size(); });
+  const still = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  window.ramStart = (on) => {
+    cancelAnimationFrame(raf);
+    run = on && !still && !window.stillMode && !window.proMode;
+    if (on) { size(); requestAnimationFrame(draw); }
+  };
+}
+</script>
+</div>
+      </div>
+      <div class="status"><span id="stat">Document: Done</span><span>Sydney NSW 2052</span></div>
+    </main>
+  </div>
+
+  <hr class="groove">
+  <div class="foot">
+    <div class="counter">You are visitor number
+      <span id="cnt"></span>
+      since this site has been up</div>
+  </div>
+</div>
+<script>
+{
+  const titles = {"home": "INDEX.HTM", "research": "RESEARCH.HTM", "talks": "TALKS.HTM", "hdr": "HDRSEM.HTM", "mmp": "MMPSEM.HTM", "sas": "ALGSEM.HTM", "undergrads": "UNDERGRD.HTM", "outreach": "OUTREACH.HTM", "contact": "CONTACT.HTM", "secret": "SECRET.EXE"};
+  const route = () => {
+    let h = (location.hash || "#home").slice(1);
+    if (!document.getElementById("p-" + h)) h = "home";
+    document.querySelectorAll(".page").forEach(p => p.classList.toggle("on", p.id === "p-" + h));
+    document.body.classList.add("routed");
+    document.querySelectorAll("#nav a").forEach(a => a.classList.toggle("cur", a.getAttribute("href") === "#" + h));
+    document.getElementById("wintitle").textContent = (h === "secret" ? "C:\\WINDOWS\\" : "C:\\HOMEPAGE\\") + titles[h];
+    document.querySelectorAll(".tb .bs a").forEach(a => a.setAttribute("href", h === "secret" ? "#home" : "#secret"));
+    if (window.ramStart) window.ramStart(h === "secret");
+    document.getElementById("stat").textContent = "Document: Done (" + titles[h].toLowerCase() + ")";
+    window.scrollTo(0, 0);
+  };
+  window.addEventListener("hashchange", route); route();
+  // ---------- lists from updates.txt ----------
+  const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  const fmt = s => esc(s).replace(/\\\$/g, '<span class="nomath">&#36;</span>').replace(/\n/g, "<br>")
+    .replace(/\[([^\]]+)\]\(((?:https?:\/\/|#|files\/)[^)\s]+)\)/g, (m, t, u) => `<a href="${u}"${u[0] === "#" ? "" : ' target="_blank" rel="noopener"'}>${t}</a>`)
+    .replace(/\*([^*\n]+)\*/g, "<i>$1</i>");
+  const safeUrl = u => /^(https?:\/\/|#|files\/[\w.-]+$)/.test(u || "") ? esc(u) : "";
+  const today = new Date(); today.setHours(0, 0, 0, 0);
+  const dayOf = e => { const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(e.date || ""); return m ? new Date(+m[1], m[2] - 1, +m[3]) : null; };
+  const badge = e => {
+    const d = dayOf(e); if (!d) return "";
+    const age = (today - d) / 864e5;
+    if (age < 0) return ' <span class="soon blink">COMING UP!</span>';
+    return age <= 31 ? ` <img class="newb" src="img/new.gif" alt="NEW!"><span class="newtxt">New</span>` : "";
+  };
+  const label = e => e.when ? esc(e.when) : (e.date ? esc(e.date.slice(0, 7).replace("-", ".")) : "");
+  const dated = (e, body) => `<li>${label(e) ? `<span class="date">${label(e)}</span> ` : ""}${body}${badge(e)}</li>`;
+  const titleLink = e => safeUrl(e.link) ? `<a href="${safeUrl(e.link)}" target="_blank" rel="noopener">${fmt(e.title || "")}</a>` : fmt(e.title || "");
+  const dropdown = e => {
+    const kind = e.slides ? "slides" : e.notes ? "notes" : "", url = safeUrl(e.slides || e.notes);
+    const parts = [], names = [];
+    if (e.abstract) { parts.push(`<p><b>Abstract.</b> ${fmt(e.abstract)}</p>`); names.push("Abstract"); }
+    if (url) { parts.push(`<p><b>${kind[0].toUpperCase() + kind.slice(1)}.</b> <a class="dl" href="${url}" target="_blank" rel="noopener"><span class="emo">&#128190; </span>Download ${kind}</a></p>`); names.push(names.length ? kind : kind[0].toUpperCase() + kind.slice(1)); }
+    return parts.length ? `<details class="tk"><summary>${names.join(" &amp; ")}</summary><div class="tkb">${parts.join("")}</div></details>` : "";
+  };
+  const render = {
+    talk: e => {
+      const extra = /27 lines/.test(e.title || "") ? ' <span class="muted">&larr; see the top of this page!</span>' : "";
+      return `<li><span class="date">${label(e)}</span> ${e.where ? fmt(e.where) + ": " : ""}<i>${fmt(e.title || "")}</i>${extra}${badge(e)}${dropdown(e)}</li>`;
+    },
+    writing: e => `<li><b>${titleLink(e)}</b>${badge(e)}${e.about ? `<br><span class="muted">${fmt(e.about)}</span>` : ""}</li>`,
+    conference: e => dated(e, titleLink(e)),
+    activity: e => dated(e, titleLink(e)),
+    teaching: e => dated(e, titleLink(e)),
+  };
+  const MON = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+  const semTalk = e => {
+    const d = dayOf(e), lab = e.when ? esc(e.when) : d ? `${d.getDate()} ${MON[d.getMonth()]} ${d.getFullYear()}` : "";
+    const head = [e.title ? `<i>${fmt(e.title)}</i>` : "", e.speaker ? fmt(e.speaker) : ""].filter(Boolean).join(", ");
+    return `<li><span class="date">${lab}</span> ${head}${badge(e)}${dropdown(e)}</li>`;
+  };
+  const seminar = (box, list) => {
+    const groups = [];
+    list.forEach(e => { const t = e.term || "Other talks"; let g = groups.find(x => x.t === t); if (!g) groups.push(g = { t, items: [] }); g.items.push(e); });
+    box.innerHTML = groups.map(g => `<h3 class="term">${fmt(g.t)}</h3><ul>${g.items.map(semTalk).join("")}</ul>`).join("") || '<p class="muted">No talks yet.</p>';
+  };
+  const KEYS = new Set(["type","date","when","title","where","abstract","slides","notes","link","about","news","term","speaker"]);
+  const fill = txt => {
+    const entries = txt.replace(/\r/g, "").split(/^\s*---\s*$/m).map(block => {
+      const e = {};
+      let last = null;
+      block.split("\n").forEach(line => {
+        if (/^\s*#/.test(line)) return;
+        const m = /^\s*([A-Za-z]+)\s*:\s?(.*)$/.exec(line);
+        if (m && KEYS.has(m[1].toLowerCase())) { last = m[1].toLowerCase(); e[last] = m[2].trim(); }
+        else if (last && line.trim()) e[last] += "\n" + line.trim();
+      });
+      return e;
+    }).filter(e => e.type || e.news);
+    const byDate = (a, b) => (dayOf(b) || 0) - (dayOf(a) || 0);
+    document.querySelectorAll("ul[data-type]").forEach(ul => {
+      const t = ul.dataset.type, list = entries.filter(e => e.type === t && render[t]);
+      const dated_ = list.filter(dayOf).sort(byDate), undated = list.filter(e => !dayOf(e));
+      ul.innerHTML = [...dated_, ...undated].map(render[t]).join("") || '<li class="muted">Nothing here yet.</li>';
+    });
+    document.querySelectorAll("div[data-seminar]").forEach(box => {
+      seminar(box, entries.filter(e => e.type === box.dataset.seminar).sort(byDate));
+    });
+    const news = entries.filter(e => e.news).slice(0, 3);
+    document.getElementById("newslist").innerHTML = news.map(e => dated(e, fmt(e.news))).join("") || '<li class="muted">No news yet.</li>';
+    if (window.renderMath) window.renderMath();
+    if (window.freezeAll) window.freezeAll();
+  };
+  const fail = msg => document.querySelectorAll("ul[data-type], #newslist, div[data-seminar]").forEach(ul => { ul.innerHTML = '<li class="muted">' + msg + '</li>'; });
+  const go = () => fetch("updates.txt", { cache: "no-cache" })
+    .then(r => { if (!r.ok) throw new Error("HTTP " + r.status); return r.text(); })
+    .then(txt => { try { fill(txt); } catch (err) { console.error(err); fail("Sorry, something went wrong displaying this list. Please reload the page."); } },
+          err => { console.error(err); fail("Could not load updates.txt. Please reload the page."); });
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", go); else go();
+
+  const roll = () => {
+    const n = 1 + Math.floor(Math.random() * 10000000);
+    document.getElementById("cnt").innerHTML = String(n).split("").map(d => `<span>${d}</span>`).join("");
+  };
+  roll();
+  const flash = (btn, html) => {
+    const old = btn.dataset.label || (btn.dataset.label = btn.innerHTML);
+    btn.innerHTML = html; btn.classList.add("flash");
+    clearTimeout(btn._t); btn._t = setTimeout(() => { btn.innerHTML = btn.dataset.label; btn.classList.remove("flash"); }, 1400);
+  };
+  document.getElementById("b-roll").addEventListener("click", e => { roll(); flash(e.currentTarget, "🎲 YOU ARE<br>NOW #" + document.getElementById("cnt").textContent.replace(/^0+/, "")); });
+  // copy e-mail
+  document.getElementById("b-mail").addEventListener("click", async e => {
+    const btn = e.currentTarget, addr = "d.matan@unsw.edu.au";
+    let ok = false;
+    try { await navigator.clipboard.writeText(addr); ok = true; } catch (err) {
+      try { const t = document.createElement("textarea"); t.value = addr; t.style.position = "fixed"; t.style.opacity = "0"; document.body.appendChild(t); t.select(); ok = document.execCommand("copy"); t.remove(); } catch (err2) {}
+    }
+    flash(btn, ok ? "✔ COPIED!" : addr);
+  });
+  // stop / play the GIFs
+  const freezeImg = img => {
+    if (img.dataset.anim || !/\.gif$|image\/gif/.test(img.src)) return;
+    const go = () => {
+      try {
+        const cv = document.createElement("canvas"); cv.width = img.naturalWidth; cv.height = img.naturalHeight;
+        cv.getContext("2d").drawImage(img, 0, 0);
+        img.dataset.anim = img.src; img.src = cv.toDataURL("image/png");
+      } catch (err) {}
+    };
+    img.complete && img.naturalWidth ? go() : img.addEventListener("load", go, { once: true });
+  };
+  let bgStill = null;
+  const freezeBg = () => {
+    if (bgStill) { document.body.style.backgroundImage = `url("${bgStill}")`; return; }
+    const m = /url\(["']?(.*?)["']?\)/.exec(getComputedStyle(document.body).backgroundImage || ""); if (!m) return;
+    const im = new Image();
+    im.onload = () => { try { const cv = document.createElement("canvas"); cv.width = im.naturalWidth; cv.height = im.naturalHeight; cv.getContext("2d").drawImage(im, 0, 0); bgStill = cv.toDataURL("image/png"); document.body.style.backgroundImage = `url("${bgStill}")`; } catch (err) {} };
+    im.src = m[1];
+  };
+  window.freezeAll = () => {
+    if (!(window.stillMode || window.proMode)) return;
+    document.querySelectorAll("img").forEach(freezeImg);
+  };
+  const setStill = on => {
+    window.stillMode = on;
+    document.documentElement.classList.toggle("still", on);
+    const btn = document.getElementById("b-gif");
+    btn.dataset.label = btn.innerHTML = on ? "▶ PLAY THE<br>GIFs" : "⏸ STOP THE<br>GIFs";
+    btn.setAttribute("aria-pressed", on ? "true" : "false");
+    if (on) { window.freezeAll(); freezeBg(); }
+    else {
+      if (!window.proMode) document.querySelectorAll("img[data-anim]").forEach(img => { img.src = img.dataset.anim; delete img.dataset.anim; });
+      document.body.style.backgroundImage = "";
+    }
+    if (window.ramStart) window.ramStart(document.getElementById("p-secret").classList.contains("on"));
+    try { localStorage.setItem("dm-still", on ? "1" : "0"); } catch (err) {}
+  };
+  document.getElementById("b-gif").addEventListener("click", () => setStill(!window.stillMode));
+  const setPro = on => {
+    window.proMode = on;
+    document.documentElement.classList.toggle("pro", on);
+    const b = document.getElementById("b-style");
+    b.textContent = on ? "Retro view" : "👔 PROFESSIONAL VIEW";
+    b.setAttribute("aria-pressed", on ? "true" : "false");
+    if (on) window.freezeAll();
+    else if (!window.stillMode) document.querySelectorAll("img[data-anim]").forEach(img => { img.src = img.dataset.anim; delete img.dataset.anim; });
+    if (window.ramStart) window.ramStart(document.getElementById("p-secret").classList.contains("on"));
+    try { localStorage.setItem("dm-pro", on ? "1" : "0"); } catch (err) {}
+    try { const u = new URL(location.href); if (on) u.searchParams.set("view", "pro"); else u.searchParams.delete("view"); history.replaceState(null, "", u.pathname + u.search + u.hash); } catch (err) {}
+  };
+  document.getElementById("b-style").addEventListener("click", () => setPro(!window.proMode));
+  // ?view=pro or ?view=retro in the address chooses the view (and the address bar follows the switch)
+  const q = new URLSearchParams(location.search).get("view");
+  let savedPro = false; try { savedPro = localStorage.getItem("dm-pro") === "1"; } catch (err) {}
+  if (q === "pro" || q === "professional") setPro(true);
+  else if (q === "retro") setPro(false);
+  else if (savedPro) setPro(true);
+  let saved = false; try { saved = localStorage.getItem("dm-still") === "1"; } catch (err) {}
+  if (saved) setStill(true);
+}
+</script>
+<script>
+{
+  const cv = document.getElementById("cremcv");
+  if (cv) {
+    const ctx = cv.getContext("2d"), W = 280, R = 3, msg = document.getElementById("crem-msg");
+    const COLS = ["#ff3b5c", "#2de2ff", "#ffd400", "#7cfc00", "#ff8c00", "#da70d6"];
+    // ---- homogeneous polynomials in x,y,z: Map "i,j,k" -> coefficient ----
+    const key = (i, j, k) => i + "," + j + "," + k, ex = k => k.split(",").map(Number);
+    const mul = (p, q) => { const r = new Map(); for (const [a, ca] of p) { const [i, j, k] = ex(a); for (const [b, cb] of q) { const [l, m, n] = ex(b); const t = key(i + l, j + m, k + n); r.set(t, (r.get(t) || 0) + ca * cb); } } return r; };
+    const lin = row => new Map([[key(1, 0, 0), row[0]], [key(0, 1, 0), row[1]], [key(0, 0, 1), row[2]]]);
+    const deg = p => { for (const k of p.keys()) { const e = ex(k); return e[0] + e[1] + e[2]; } return 0; };
+    const normalize = (p, tol) => { let m = 0; for (const v of p.values()) m = Math.max(m, Math.abs(v)); const r = new Map(); if (!m) return r; for (const [k, v] of p) if (Math.abs(v) > tol * m) r.set(k, v / m); return r; };
+    const subst = (p, L) => { // replace x,y,z by the linear forms L[0],L[1],L[2]
+      const one = new Map([[key(0, 0, 0), 1]]), cache = new Map();
+      const pw = (t, e) => { const ck = t + "^" + e; if (cache.has(ck)) return cache.get(ck); let v = one; for (let s = 0; s < e; s++) v = mul(v, L[t]); cache.set(ck, v); return v; };
+      const r = new Map();
+      for (const [k, c] of p) { const [i, j, l] = ex(k); for (const [kk, v] of mul(mul(pw(0, i), pw(1, j)), pw(2, l))) r.set(kk, (r.get(kk) || 0) + c * v); }
+      return r;
+    };
+    const sigmaStrip = p => { // x^i y^j z^k -> u^(j+k) v^(i+k) w^(i+j), then remove the monomial factor (exceptional lines)
+      let r = new Map();
+      for (const [k, c] of p) { const [i, j, l] = ex(k); const t = key(j + l, i + l, i + j); r.set(t, (r.get(t) || 0) + c); }
+      r = normalize(r, 1e-8);
+      const mn = [Infinity, Infinity, Infinity];
+      for (const k of r.keys()) ex(k).forEach((e, t) => { mn[t] = Math.min(mn[t], e); });
+      const s = new Map(); for (const [k, c] of r) { const e = ex(k); s.set(key(e[0] - mn[0], e[1] - mn[1], e[2] - mn[2]), c); }
+      return s;
+    };
+    const det3 = M => M[0][0] * (M[1][1] * M[2][2] - M[1][2] * M[2][1]) - M[0][1] * (M[1][0] * M[2][2] - M[1][2] * M[2][0]) + M[0][2] * (M[1][0] * M[2][1] - M[1][1] * M[2][0]);
+    const inv3 = M => { const d = det3(M), c = (r, s) => { const a = [0, 1, 2].filter(x => x !== r), b = [0, 1, 2].filter(x => x !== s); return ((r + s) % 2 ? -1 : 1) * (M[a[0]][b[0]] * M[a[1]][b[1]] - M[a[0]][b[1]] * M[a[1]][b[0]]); };
+      return [0, 1, 2].map(i => [0, 1, 2].map(j => c(j, i) / d)); };
+    const cremona = (F, P) => {
+      const A = [[P[0][0], P[1][0], P[2][0]], [P[0][1], P[1][1], P[2][1]], [1, 1, 1]];
+      const G = sigmaStrip(subst(F, A.map(lin)));
+      return normalize(subst(G, inv3(A).map(lin)), 1e-10);
+    };
+    // ---- affine evaluation (z = 1) ----
+    const terms = F => [...F].map(([k, c]) => { const [i, j] = ex(k); return [i, j, c]; });
+    const ev = (T, x, y) => { let f = 0, fx = 0, fy = 0, fxx = 0, fxy = 0, fyy = 0;
+      for (const [i, j, c] of T) { const xi = x ** i, yj = y ** j; f += c * xi * yj;
+        if (i) fx += c * i * x ** (i - 1) * yj; if (j) fy += c * j * xi * y ** (j - 1);
+        if (i > 1) fxx += c * i * (i - 1) * x ** (i - 2) * yj; if (i && j) fxy += c * i * j * x ** (i - 1) * y ** (j - 1); if (j > 1) fyy += c * j * (j - 1) * xi * y ** (j - 2); }
+      return { f, fx, fy, fxx, fxy, fyy }; };
+    // ---- state: alpha is recorded by its ramification curves and the branch points of their residues ----
+    const L = (a, b, c) => lin([a, b, c]);
+    const cross = (u, v) => [u[1] * v[2] - u[2] * v[1], u[2] * v[0] - u[0] * v[2], u[0] * v[1] - u[1] * v[0]];
+    const nrm = v => { const n = Math.hypot(...v) || 1; return v.map(t => t / n); };
+    const same = (u, v) => Math.hypot(...cross(nrm(u), nrm(v))) < 1e-7;
+    const START = () => {
+      const ls = [[0, 1, 1.2], [1.6, -1, 1.1], [-1.6, -1, 1.1]];
+      const V = (i, j) => nrm(cross(ls[i], ls[j]));
+      return [{ F: L(...ls[0]), beta: [V(0, 1), V(0, 2)] }, { F: L(...ls[1]), beta: [V(0, 1), V(1, 2)] }, { F: L(...ls[2]), beta: [V(0, 2), V(1, 2)] }];
+    };
+    let comps, specials, pts, snaps, layer, history = [];
+    const curves = () => comps.map(c => c.F);
+    const toS = (x, y) => [(x + R) / (2 * R) * W, (R - y) / (2 * R) * W];
+    const toW = (sx, sy) => [sx / W * 2 * R - R, R - sy / W * 2 * R];
+    const inside = (x, y) => Math.abs(x) <= R * 1.02 && Math.abs(y) <= R * 1.02;
+    const findSpecials = () => {
+      const out = [], T = curves().map(terms), add = (x, y) => { if (inside(x, y) && !out.some(p => Math.hypot(p[0] - x, p[1] - y) < 1e-5)) out.push([x, y]); };
+      const seeds = []; for (let a = 0; a < 15; a++) for (let b = 0; b < 15; b++) seeds.push([-R + (a + .5) * 2 * R / 15, -R + (b + .5) * 2 * R / 15]);
+      for (let i = 0; i < T.length; i++) for (let j = i + 1; j < T.length; j++) for (let [x, y] of seeds) { // intersections
+        let ok = false; for (let it = 0; it < 40; it++) { const a = ev(T[i], x, y), b = ev(T[j], x, y), d = a.fx * b.fy - a.fy * b.fx; if (Math.abs(d) < 1e-14) break;
+          const dx = (a.f * b.fy - a.fy * b.f) / d, dy = (a.fx * b.f - a.f * b.fx) / d; x -= dx; y -= dy; if (!isFinite(x) || Math.abs(x) > 50) break; if (Math.hypot(dx, dy) < 1e-14) { ok = true; break; } }
+        if (ok || (inside(x, y) && Math.abs(ev(T[i], x, y).f) + Math.abs(ev(T[j], x, y).f) < 1e-11)) add(x, y); }
+      T.forEach((t, ti) => { if (deg(comps[ti].F) < 2) return; for (let [x, y] of seeds) { // singular points
+        for (let it = 0; it < 40; it++) { const e = ev(t, x, y), d = e.fxx * e.fyy - e.fxy * e.fxy; if (Math.abs(d) < 1e-14) break;
+          const dx = (e.fx * e.fyy - e.fy * e.fxy) / d, dy = (e.fxx * e.fy - e.fxy * e.fx) / d; x -= dx; y -= dy; if (!isFinite(x) || Math.abs(x) > 50) break; if (Math.hypot(dx, dy) < 1e-14) break; }
+        const e = ev(t, x, y); if (inside(x, y) && Math.abs(e.f) < 1e-10 && Math.abs(e.fx) + Math.abs(e.fy) < 1e-8) add(x, y); } });
+      return out;
+    };
+    const drawLayer = () => { // curves via marching squares, cached
+      layer = document.createElement("canvas"); layer.width = W * 2; layer.height = W * 2;
+      const g = layer.getContext("2d"); g.scale(2, 2);
+      const N = 170, h = 2 * R / N;
+      curves().forEach((F, ci) => { const T = terms(F), v = [];
+        for (let a = 0; a <= N; a++) { v.push(new Float64Array(N + 1)); for (let b = 0; b <= N; b++) v[a][b] = ev(T, -R + a * h, -R + b * h).f; }
+        g.strokeStyle = COLS[ci % COLS.length]; g.lineWidth = 2.2; g.shadowColor = g.strokeStyle; g.shadowBlur = 6; g.beginPath();
+        const P = (a, b, a2, b2) => { const f1 = v[a][b], f2 = v[a2][b2], t = f1 / (f1 - f2); return toS(-R + (a + (a2 - a) * t) * h, -R + (b + (b2 - b) * t) * h); };
+        for (let a = 0; a < N; a++) for (let b = 0; b < N; b++) {
+          const e = []; const c = [[a, b], [a + 1, b], [a + 1, b + 1], [a, b + 1]];
+          for (let s = 0; s < 4; s++) { const [p, q] = c[s], [p2, q2] = c[(s + 1) % 4]; if ((v[p][q] > 0) !== (v[p2][q2] > 0)) e.push(P(p, q, p2, q2)); }
+          for (let s = 0; s + 1 < e.length; s += 2) { g.moveTo(e[s][0], e[s][1]); g.lineTo(e[s + 1][0], e[s + 1][1]); } }
+        g.stroke(); g.shadowBlur = 0; });
+      specials.forEach(([x, y]) => { const [sx, sy] = toS(x, y); g.strokeStyle = "rgba(255,255,255,.7)"; g.lineWidth = 1.2; g.beginPath(); g.arc(sx, sy, 5, 0, 7); g.stroke(); });
+      comps.forEach(c => c.beta.forEach(p => { if (Math.abs(p[2]) < 1e-9) return; const [sx, sy] = toS(p[0] / p[2], p[1] / p[2]); g.fillStyle = "#fff"; g.beginPath(); g.moveTo(sx, sy - 4); g.lineTo(sx + 4, sy); g.lineTo(sx, sy + 4); g.lineTo(sx - 4, sy); g.closePath(); g.fill(); }));
+    };
+    const describe = () => {
+      const names = { 1: "line", 2: "conic", 3: "cubic", 4: "quartic", 5: "quintic", 6: "sextic" };
+      const T = curves().map(terms);
+      const parts = curves().map((F, i) => { const d = deg(F), sing = d > 1 && specials.some(([x, y]) => { const e = ev(T[i], x, y); return Math.abs(e.f) < 1e-9 && Math.abs(e.fx) + Math.abs(e.fy) < 1e-7; });
+        return (sing ? "singular " : "") + (names[d] || "degree " + d + " curve"); });
+      if (!parts.length) return "empty: the class is unramified, so trivial!";
+      const order = curves().map((F, i) => [deg(F), parts[i]]).sort((x, y) => x[0] - y[0]).map(x => x[1]);
+      const counts = {}; order.forEach(p => counts[p] = (counts[p] || 0) + 1);
+      const word = { 1: "a", 2: "two", 3: "three", 4: "four" };
+      return Object.entries(counts).map(([p, n]) => (n > 1 ? (word[n] || n) + " " + p + "s" : (/^[aeiou]/.test(p) ? "an " : "a ") + p)).join(" + ");
+    };
+    const draw = () => {
+      ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.clearRect(0, 0, cv.width, cv.height);
+      const d = cv.width / W; ctx.setTransform(d, 0, 0, d, 0, 0);
+      ctx.fillStyle = "#05031a"; ctx.fillRect(0, 0, W, W);
+      const T = performance.now() / 1000, still = window.stillMode || window.proMode;
+      for (let s = 0; s < 70; s++) { // twinkling stars
+        const b = still ? 0.45 + (s * 37 % 10) / 25 : 0.25 + 0.75 * Math.abs(Math.sin(T * (0.6 + (s % 7) * 0.25) + s * 1.7));
+        const x = (s * 97) % W, y = (s * 61 + s * s) % W;
+        ctx.fillStyle = "rgba(255,255,255," + b.toFixed(3) + ")"; ctx.fillRect(x, y, 1.3, 1.3);
+        if (!still && b > 0.93 && s % 3 === 0) { ctx.fillRect(x - 2, y + .4, 5, .6); ctx.fillRect(x + .4, y - 2, .6, 5); }
+      }
+      ctx.drawImage(layer, 0, 0, W, W);
+      ctx.strokeStyle = "rgba(255,255,255,.25)"; ctx.setLineDash([4, 4]); ctx.beginPath();
+      pts.forEach((p, i) => { const [sx, sy] = toS(...p); i ? ctx.lineTo(sx, sy) : ctx.moveTo(sx, sy); }); ctx.closePath(); ctx.stroke(); ctx.setLineDash([]);
+      pts.forEach((p, i) => { const [sx, sy] = toS(...p);
+        ctx.beginPath(); ctx.arc(sx, sy, 7, 0, 7); ctx.fillStyle = "#fff"; ctx.fill();
+        ctx.lineWidth = 3; ctx.strokeStyle = snaps[i] === "special" ? "#ffd400" : snaps[i] === "curve" ? "#39ff14" : "#888"; ctx.stroke();
+        ctx.fillStyle = "#000"; ctx.font = "bold 10px Arial"; ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.fillText(i + 1, sx, sy + .5); });
+    };
+    const rebuild = () => { specials = findSpecials(); drawLayer(); draw(); };
+    const reset = () => {
+      comps = START();
+      pts = [[(-1.1 - 1.2) / 1.6, -1.2], [1.0, -1.2], [0.4, -0.1]]; snaps = ["special", "curve", "free"];
+      rebuild(); msg.textContent = "Ram(\u03b1) = " + describe();
+    };
+    // ---- snapping ----
+    const snap = (x, y) => {
+      const rs = 14 * 2 * R / W, rc = 10 * 2 * R / W;
+      let best = null, bd = rs;
+      specials.forEach(p => { const d = Math.hypot(p[0] - x, p[1] - y); if (d < bd) { bd = d; best = p; } });
+      if (best) return [[best[0], best[1]], "special"];
+      let cb = null, cd = rc;
+      curves().forEach(F => { const T = terms(F); let u = x, v = y;
+        for (let it = 0; it < 12; it++) { const e = ev(T, u, v), g2 = e.fx * e.fx + e.fy * e.fy; if (g2 < 1e-18) break; u -= e.f * e.fx / g2; v -= e.f * e.fy / g2; }
+        const d = Math.hypot(u - x, v - y); if (isFinite(d) && d < cd && Math.abs(ev(T, u, v).f) < 1e-12) { cd = d; cb = [u, v]; } });
+      return cb ? [cb, "curve"] : [[x, y], "free"];
+    };
+    let drag = -1;
+    const wpos = e => { const r = cv.getBoundingClientRect(); return toW((e.clientX - r.left) * W / r.width, (e.clientY - r.top) * W / r.height); };
+    cv.addEventListener("pointerdown", e => { const [x, y] = wpos(e); let bd = 16 * 2 * R / W;
+      pts.forEach((p, i) => { const d = Math.hypot(p[0] - x, p[1] - y); if (d < bd) { bd = d; drag = i; } });
+      if (drag >= 0) { cv.setPointerCapture(e.pointerId); cv.style.cursor = "grabbing"; } });
+    cv.addEventListener("pointermove", e => { if (drag < 0) return; let [x, y] = wpos(e); x = Math.max(-R, Math.min(R, x)); y = Math.max(-R, Math.min(R, y));
+      const [p, kind] = snap(x, y); pts[drag] = p; snaps[drag] = kind; draw(); });
+    const end = () => { drag = -1; cv.style.cursor = "grab"; };
+    cv.addEventListener("pointerup", end); cv.addEventListener("pointercancel", end);
+    document.getElementById("crem-reset").addEventListener("click", reset);
+    // tangent directions (affine) of the curve F at the point (x,y): one if smooth, two at a node
+    const tangents = (F, x, y) => { const e = ev(terms(F), x, y);
+      if (Math.hypot(e.fx, e.fy) > 1e-6) return [[-e.fy, e.fx]];
+      const { fxx: A2, fxy: B2, fyy: C2 } = e, D = Math.max(0, B2 * B2 - A2 * C2);
+      if (Math.abs(C2) > 1e-9) return [[1, (-B2 + Math.sqrt(D)) / C2], [1, (-B2 - Math.sqrt(D)) / C2]];
+      if (Math.abs(A2) > 1e-9) return [[(-B2 + Math.sqrt(D)) / A2, 1], [(-B2 - Math.sqrt(D)) / A2, 1]];
+      return [[1, 0], [0, 1]]; };
+    const pushForward = P => {
+      const A = [[P[0][0], P[1][0], P[2][0]], [P[0][1], P[1][1], P[2][1]], [1, 1, 1]], Ai = inv3(A);
+      const app = (M, v) => M.map(r => r[0] * v[0] + r[1] * v[1] + r[2] * v[2]);
+      const base = P.map(p => [p[0], p[1], 1]);
+      const vertexOf = q => base.findIndex(b => same(b, q));
+      const sigma = u => [u[1] * u[2], u[0] * u[2], u[0] * u[1]];
+      // image of a branch point q of the residue of the curve F (k-th branch of F through q)
+      const imageOf = (q, F, k) => {
+        const i = vertexOf(q);
+        if (i >= 0) { // a branch through the base point p_i lands on the opposite side, in its tangent direction
+          const ts = tangents(F, P[i][0], P[i][1]), t = ts[Math.min(k, ts.length - 1)];
+          const w = app(Ai, [t[0], t[1], 0]), s = [0, 0, 0], j = (i + 1) % 3, l = (i + 2) % 3;
+          s[j] = w[l]; s[l] = w[j];
+          return nrm(app(A, s));
+        }
+        const u = app(Ai, q), un = Math.hypot(...u);
+        for (let s = 0; s < 3; s++) if (Math.abs(u[s]) < 1e-9 * un) return nrm(base[s]); // on a contracted side: goes to the opposite vertex
+        return nrm(app(A, sigma(u)));
+      };
+      const isBranch = i => comps.some(c => c.beta.some(q => same(q, base[i])));
+      const next = [];
+      comps.forEach(c => {
+        const G = cremona(c.F, P);
+        if (deg(G) === 0) return; // contracted: this curve disappears
+        const seen = new Map();
+        const beta = c.beta.map(q => { const i = vertexOf(q), k = i >= 0 ? (seen.get(i) || 0) : 0; if (i >= 0) seen.set(i, k + 1); return imageOf(q, c.F, k); });
+        next.push({ F: G, beta });
+      });
+      for (let i = 0; i < 3; i++) if (isBranch(i)) { // the exceptional curve over p_i (the opposite side) becomes ramified
+        const beta = [];
+        comps.forEach(c => { let k = 0; c.beta.forEach(q => { if (same(q, base[i])) { beta.push(imageOf(q, c.F, k)); k++; } }); });
+        next.push({ F: normalize(lin(Ai[i]), 1e-12), beta });
+      }
+      return next;
+    };
+    document.getElementById("crem-go").addEventListener("click", () => {
+      const [a, b, c] = pts, area = (b[0] - a[0]) * (c[1] - a[1]) - (b[1] - a[1]) * (c[0] - a[0]);
+      if (Math.abs(area) < 1e-6) { msg.textContent = "The three points are collinear!"; return; }
+      const next = pushForward(pts), top = Math.max(0, ...next.map(c => deg(c.F)));
+      if (top > 8) { msg.textContent = "That gives degree " + top + ". Too wild! Snap the points onto Ram."; return; }
+      comps = next; rebuild(); snaps = pts.map(p => snap(p[0], p[1])[1]); draw();
+      msg.textContent = "Ram(α) = " + describe();
+    });
+    reset();
+    let last = 0;
+    const tick = now => {
+      const on = document.getElementById("p-research").classList.contains("on") && !window.stillMode && !window.proMode && !document.hidden;
+      if (on && now - last > 70) { last = now; draw(); }
+      requestAnimationFrame(tick);
+    };
+    if (!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches)) requestAnimationFrame(tick);
+  }
+}
+</script>
+<script>
+window.renderMath = () => {
+  if (!window.katexReady) return;
+  try { renderMathInElement(document.body, {ignoredClasses:["nomath"], delimiters:[{left:"$$",right:"$$",display:true},{left:"$",right:"$",display:false}], throwOnError:false}); } catch (e) {}
+};
+window.addEventListener("load", () => {
+  const K = "katex/";
+  const l = document.createElement("link"); l.rel = "stylesheet"; l.media = "print"; l.onload = () => { l.media = "all"; }; l.href = K + "katex.min.css"; document.head.appendChild(l);
+  const add = (src, cb) => { const s = document.createElement("script"); s.src = src; s.async = true; s.onload = cb; document.body.appendChild(s); };
+  add(K + "katex.min.js", () => add(K + "contrib/auto-render.min.js", () => {
+    window.katexReady = true; window.renderMath();
+  }));
+});
+</script>
+</body>
+</html>

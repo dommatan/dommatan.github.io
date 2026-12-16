@@ -1,0 +1,574 @@
+# ============================================================
+#  WEBSITE UPDATES FILE
+#  Everything in the lists on the website comes from this file.
+#
+#  TO ADD SOMETHING: copy one of the blocks below, paste it at the
+#  TOP of the list (just under the line of = signs at the end of these
+#  instructions), change the details, then press "Commit changes".
+#  The website updates itself about a minute later.
+#
+#  Each block is separated by a line with three dashes:  ---
+#
+#  type:     talk, writing, conference, activity, teaching, news, hdr or mmp
+#            (talk -> Talks page, writing -> Research & Writings,
+#             conference -> Talks & Conferences, activity -> Outreach,
+#             teaching -> For Undergraduates (Teaching),
+#             news -> ONLY appears in Latest News,
+#             hdr -> HDR Seminar page, mmp -> MMP Seminar page)
+#  date:     YYYY-MM-DD   (used for sorting, and for the flashing NEW!,
+#            which shows automatically for 31 days after this date;
+#            a future date shows COMING UP! instead)
+#  when:     optional text shown instead of the date, e.g. T3 2025
+#  title:    the main text
+#  where:    (talks) where the talk was given
+#  term:     (hdr, mmp) e.g. Term 1, 2027 -- talks are grouped by this
+#  speaker:  (hdr, mmp) e.g. [Jane Doe](https://...) (UNSW)
+#  abstract: the abstract; $maths$ works. It can run over several
+#            lines (each new line starts a new line on the site).
+#  slides:   (talks) link to slides     notes: (talks) link to notes
+#  link:     (writings, conferences) a link for the title
+#  about:    (writings) a one-line description
+#  news:     the HIDDEN part: if a block has a news: line, that text
+#            goes in "Latest News" on the home page. Latest News shows
+#            the news: lines of the 3 blocks nearest the TOP of this file.
+#
+#  Formatting: *italics*   [link text](https://...)   $x^2$
+#              write \$ for a real dollar sign, e.g. \$100
+#  Lines starting with # (like these) are ignored.
+# ============================================================
+
+type: news
+date: 2026-12-16
+news: This home page opened!
+---
+type: talk
+date: 2026-12-01
+title: The Sarkisov program for mildly noncommutative surfaces
+where: AustMS, the 70th Annual Meeting of the Australian Mathematical Society
+abstract: The minimal model program tells us that to classify varieties of a given dimension we should first find some best representatives in each birational class. These representatives need not be unique, so the next question is how they relate to one another. For Mori fibre spaces, the Sarkisov program answers this: any two in the same birational class are connected by a sequence of elementary birational maps called Sarkisov links. In this talk, we will see how this extends to terminal orders on surfaces, which are mildly noncommutative analogues of smooth surfaces. As an application, we will construct division algebras over function fields of surfaces with the smallest possible $\mathbb{C}$-automorphism group.
+news: Talk at the AustMS 70th Annual Meeting: *The Sarkisov program for mildly noncommutative surfaces*.
+slides: files/AustMS2026.pdf
+---
+type: talk
+date: 2026-11-16
+title: The Sarkisov program for mildly noncommutative surfaces
+where: Algebra Down Under (10th Australian Algebra Conference)
+abstract: The minimal model program tells us that to classify varieties of a given dimension we should first find some best representatives in each birational class. These representatives need not be unique, so the next question is how they relate to one another. For Mori fibre spaces, the Sarkisov program answers this: any two in the same birational class are connected by a sequence of elementary birational maps called Sarkisov links. In this talk, we will see how this extends to terminal orders on surfaces, which are mildly noncommutative analogues of smooth surfaces. As an application, we will construct division algebras over function fields of surfaces with the smallest possible $\mathbb{C}$-automorphism group.
+news: Same talk at Algebra Down Under, the 10th Australian Algebra Conference.
+slides: files/AustMS2026.pdf
+---
+type: talk
+date: 2026-10-27
+title: The cone and contraction theorems for surfaces
+where: [The Minimal Model Program Seminar](#mmp)
+abstract: Surfaces are hard to classify up to isomorphism, not least because there are often no non-constant morphisms between them at all. We motivate birational classification instead, and then introduce the minimal model program for surfaces: first naively, by contracting $(-1)$-curves, and then through the cone of curves. Time permitting, we prove the cone and contraction theorems using the rationality and basepoint-freeness theorems. Finally, we explain how extremal contractions lead to a minimal model or a Mori fibre space as a “best” model in each birational class.
+notes: files/cone-and-contraction-theorems-notes.pdf
+news: The [MMP learning seminar](#mmp) started, opening with my talk on the cone and contraction theorems for surfaces.
+---
+type: talk
+date: 2026-10-15
+title: What is a curve?
+where: [UNSW Student Algebra Seminar](#sas)
+abstract: Curves are ubiquitous across mathematics, and yet, when different mathematicians speak of a curve, there is a good chance they are speaking of different things. In this talk, I will give a gentle introduction to the beautiful theory of algebraic curves. In the first half, we will see how curves unify seemingly disparate areas of mathematics (algebra, complex analysis and algebraic geometry), and how this marriage of fields yields a discrete classification of curves by a single number, the genus. In the second half of the talk, we will refine this to a continuous classification, and see that isomorphism classes of curves of a fixed genus are themselves parametrised by a geometric space: the moduli space of curves. This part will be entirely introductory, focusing on a few simple examples.
+notes: files/AnIntroToCurves.pdf
+---
+type: talk
+date: 2026-08-10
+title: Noncommutative surfaces and birational automorphisms
+where: UNSW Mathematics and Statistics postgraduate conference 2026
+abstract: In this talk, we examine how the birational geometry of certain "noncommutative varieties" can be used to construct families of division algebras with as few symmetries as possible.
+slides: files/2026-08-postgrad-conference-slides.pdf
+---
+type: talk
+date: 2026-07-14
+title: Projective varieties and rational maps
+where: USYD Algebraic Geometry reading group
+abstract: This talk covers some of the material found in Chapter 1 of Hartshorne, in particular sections 3 and 5, from a slightly different viewpoint.
+notes: files/projective-varieties-and-rational-maps.pdf
+---
+type: talk
+date: 2026-06-19
+title: A utilitarian introduction to spectral sequences
+where: Anna Romanov's research group meeting
+abstract: Spectral sequences are a powerful but often intimidating tool in homological algebra. Their basic premise is simple: replace a difficult homological computation with a sequence of “easier” computations which in some sense converge to the desired answer. In this talk, I will introduce the spectral sequences arising from a double complex. We will see how one might naturally arrive at their construction, and explore how they are used in practice through applications including a proof of the snake lemma and a computation of the integral homology of the odd dihedral groups.
+notes: files/utilitarian-guide-to-spectral-sequences.pdf
+---
+type: talk
+date: 2026-05-25
+title: The birational geometry of orders on surfaces
+where: University of Melbourne Algebraic Geometry Seminar
+abstract: The study of division rings over function fields of surfaces motivates a rich noncommutative birational geometry. Orders on surfaces serve as natural "noncommutative models" of these division rings, and their birational geometry turns out to be at least as rich as that of classical surfaces, with analogues of the minimal model program and the Sarkisov program available in this setting. This talk gives an introduction to these ideas, surveying the birational geometry of orders on surfaces and my recent work on the Sarkisov program for orders, with a view towards the structure of division rings over function fields of surfaces.
+slides: files/2026-05-melbourne-slides.pdf
+---
+type: talk
+date: 2026-04-16
+title: The Artin–Mumford sequence
+where: University of Utah BAGELS(&BIKES) Seminar
+abstract: The Artin-Mumford sequence is a canonical complex in etale cohomology that measures the obstruction to extending an Azumaya algebra from the generic point of a smooth projective surface to the whole surface. In this talk, I will give a brief account of its origins, explain how to read and interpret the sequence, and illustrate how it encodes a notion of ramification data for Brauer classes. I will then show how this perspective can be used to study the birational geometry of certain "noncommutative surfaces," providing insight into which division algebras can arise over the function field of a surface.
+slides: files/2026-04-utah-artin-mumford-slides.pdf
+---
+type: talk
+date: 2026-03-16
+title: How do we study a field?
+where: [UNSW Mathematics and Statistics HDR Seminar](#hdr)
+abstract: Fields such as the rational numbers, real numbers, complex numbers, and finite fields appear early in our mathematical careers. To do any meaningful systematic study of these objects, we are rapidly led to the study of field extensions. For finite extensions, two complementary viewpoints dominate: algebraic number theory studies an extension through its “integral models” such as rings of integers, and Galois theory studies it through its symmetries. For infinite extensions, these ideas must be broadened. The arithmetic viewpoint leads to geometric models, replacing rings of integers with algebraic varieties, while the symmetry viewpoint leads to the study of birational automorphisms. In this talk, we will show how even seemingly simple questions about infinite field extensions naturally lead us to consider vast families of geometric models and the many interesting transformations between them.
+slides: files/2026-03-hdr-seminar-slides.pdf
+---
+type: talk
+date: 2025-12-09
+title: The Sarkisov Program for Surfaces Enriched by a Brauer Class
+where: AustMS, the 69th Annual Meeting of the Australian Mathematical Society
+abstract: The classical Sarkisov Program provides a systematic way to 'untwist' a birational transformation between Mori fibre spaces (special varieties appearing as end results of the minimal model program) into a finite sequence of elementary transformations called Sarkisov links. Motivated by the study of noncommutative surfaces arising from maximal orders in central simple algebras, we introduce an enriched version of this program for surfaces equipped with a Brauer class. We describe how birational maps between such Brauer pairs decompose into elementary links compatible with the ramification data of the Brauer class on the surface, and illustrate through examples how the presence of nontrivial Brauer information alters the classical birational geometry - producing new types of obstructions not visible in the commutative case.
+slides: files/2025-12-austms-slides.pdf
+---
+type: talk
+date: 2025-08-11
+title: Classifying algebraic surfaces
+where: UNSW Mathematics and Statistics postgraduate conference 2025
+abstract: In this talk I discuss how to (begin to) classify smooth projective varieties over the complex numbers. By considering the graph G whose vertices correspond to surfaces and whose arrows correspond to blow-ups of surfaces, we can study the complete family of surfaces by studying properties of G and its connected components.
+slides: files/2025-08-postgrad-conference-slides.pdf
+---
+type: talk
+date: 2025-04-29
+title: The Sarkisov Program
+where: UNSW pure mathematics seminar (PhD confirmation talk)
+abstract: When pursuing a classification program as broad as the Mori program - the classification of projective varieties up to birational equivalence - it is critical to have a series of guiding strategic schemes by which to approach the classification. For instance, (1) isolate some distinguished representatives to be considered the ‘best’ in each equivalence class, and (2) understand the relationships between the many possible best representatives. Towards scheme (2), in this talk I will give a visual introduction to the Sarkisov program - an elegant algorithm which factorises birational maps between best representatives (when the best representative is not unique) into a series of ‘elementary’ transformations (of which there are exactly 4 types).
+slides: files/2025-04-sarkisov-program-slides.pdf
+---
+type: talk
+date: 2025-03-03
+title: Classifying algebraic curves and surfaces
+where: [UNSW Mathematics and Statistics PhD/Masters Seminar](#hdr)
+abstract: One of the ultimate goals of algebraic geometry is the attempt to classify all geometric objects obtained by systems of polynomials up to some notion of “isomorphism.” In practice, this is too difficult and so we must loosen some conditions to say anything meaningful. In this talk, I will give a very rough outline of what classification theory looks like in the case of algebraic curves and surfaces (over the complex numbers) using the weaker notion of “birational equivalence.” Minimal knowledge is assumed, and all are welcome!
+slides: files/2025-03-phd-masters-seminar-slides.pdf
+---
+type: talk
+date: 2023-11-16
+title: Cubic surfaces and their 27 lines
+where: UNSW pure mathematics seminar (Honours talk)
+abstract: Anyone who deals with algebraic geometry has at some point in their lives heard the phrase "every cubic surface has 27 lines." The result itself was first proved in 1849 by Cayley and Salmon, and yet continues to charm modern geometers. Why, for instance, should we expect an arbitrary cubic surface to have finitely many lines? Moreover, why is the symmetry group acting on the configuration of lines the Weyl group $W(E_6)$ of the exceptional root system $E_6$? I plan to discuss the answer to both of these questions. I will conclude by briefly placing the story of cubic surfaces (and more generally, del Pezzo surfaces) in a modern context, with a view towards two active areas of research: the Minimal Model Program on one side, and the intersection between del Pezzo surfaces and representations of Lie algebras on the other.
+slides: files/2023-11-cubic-surfaces-27-lines-slides.pdf
+---
+type: writing
+date: 2026-10-15
+title: An introduction to curves and their classification
+link: files/AnIntroToCurves.pdf
+about: Notes for my talk “What is a curve?” at the UNSW Student Algebra Seminar: how algebra, complex analysis and algebraic geometry meet in the theory of curves, and the classification of curves by genus.
+---
+type: writing
+date: 2026-10-27
+title: The cone and contraction theorems
+link: files/cone-and-contraction-theorems-notes.pdf
+about: Notes for my talk opening the MMP learning seminar: the classification problem for surfaces, a crude MMP via $(-1)$-curves, and extremal contractions.
+---
+type: writing
+date: 2026-06-03
+title: A user's guide to the Artin–Mumford sequence
+link: files/users-guide-artin-mumford-sequence.pdf
+about: A note outlining the groups and maps in the Artin–Mumford sequence. A sequel on its application to the ramification of orders is in progress.
+---
+type: writing
+date: 2026-06-03
+title: A note on the ramification formula for cyclic algebras
+link: files/ramification-formula-cyclic-algebras.pdf
+about: A short note clarifying the ramification formula for symbol algebras, avoiding residue maps in Galois cohomology.
+---
+type: writing
+date: 2026-06-29
+title: A utilitarian guide to spectral sequences
+link: files/utilitarian-guide-to-spectral-sequences.pdf
+about: The spectral sequences of a double complex, introduced naturally; applications to the snake lemma, the Lyndon–Hochschild–Serre spectral sequence and the integral homology of odd dihedral groups.
+---
+type: writing
+date: 2026-07-14
+title: Projective varieties and rational maps
+link: files/projective-varieties-and-rational-maps.pdf
+about: Notes for a talk at the USYD algebraic geometry reading group, based on Hartshorne I.3 and I.5.
+---
+type: writing
+date: 2023-11-01
+title: Honours thesis: *Del Pezzo Surfaces*
+link: files/honours-thesis-del-pezzo-surfaces.pdf
+about: Completed under the supervision of Prof. Daniel Chan.
+---
+type: conference
+date: 2027-01-18
+when: 18–29 Jan 2027
+title: SMRI Summer School 2027 “Rigidity, Geometry, Dynamics”, University of Sydney: course *Algebraic geometry from a topological viewpoint* (Benson Farb)
+link: https://mathematical-research-institute.sydney.edu.au/smri-summer-school-2027/
+---
+type: conference
+date: 2026-12-01
+title: AustMS 2026, the 70th Annual Meeting of the Australian Mathematical Society, UWA Perth (speaker)
+link: https://austms.org.au/annual-conference/
+---
+type: conference
+date: 2026-11-16
+title: Algebra Down Under 2026, the 10th Australian Algebra Conference, Western Sydney University (speaker)
+link: https://adu2027.github.io/10thaac/
+---
+type: conference
+date: 2026-10-01
+title: USYD Workshop on Elliptic Curves
+link: https://sites.google.com/view/elliptic-curves/
+---
+type: conference
+date: 2026-07-08
+title: Algebraic Geometry in Melbourne
+link: https://algemel.github.io/
+---
+type: conference
+date: 2026-02-04
+title: SMRI Algebraic Geometry workshop and mini-courses
+link: https://sites.google.com/view/ag-workshop-sydney-2026/home
+---
+type: conference
+date: 2025-07-01
+when: T2 2025
+title: UNSW Maths & Stats postgraduate conference 2025 (organising committee, speaker and chair)
+link: https://www.unsw.edu.au/science/our-schools/maths/student-life-resources/postgraduate-research/postgrad-conference
+---
+type: conference
+date: 2024-12-16
+title: SMRI Algebraic Geometry workshop
+link: https://sites.google.com/view/ag-workshop-smrisydney-2024/home
+---
+type: conference
+date: 2024-12-09
+title: MATRIX Algebraic Geometry conference
+link: https://www.matrix-inst.org.au/events/algebraic-geometry/
+---
+type: activity
+date: 2026-10-19
+when: T3 2026, week 6
+title: Helped with the students-vs-staff maths soccer match
+---
+type: activity
+date: 2026-09-05
+title: UNSW Open Day outreach
+---
+type: activity
+date: 2026-08-12
+title: Co-organised the HDR board games night with Khue Tran
+---
+type: activity
+date: 2025-12-01
+when: Dec 2025 – Jan 2026
+title: Co-organised and presented at the Central Simple Algebras and Galois Cohomology reading group, with Nathan Todd
+---
+type: activity
+date: 2025-10-03
+title: Panel member, Honours information session in mathematics
+---
+type: activity
+date: 2025-09-15
+when: T3 2025
+title: Organised the UNSW Science trivia event
+---
+type: activity
+date: 2025-09-06
+title: UNSW Open Day outreach
+---
+type: activity
+date: 2026-06-01
+title: Demonstrator at the [Do The Maths](https://www.unsw.edu.au/science/our-schools/maths/engage-with-us/high-school-students-and-teachers/do-the-maths-flagship-annual-event) outreach workshop
+---
+type: activity
+date: 2025-06-01
+when: T2 2025
+title: Demonstrator at the [Do The Maths](https://www.unsw.edu.au/science/our-schools/maths/engage-with-us/high-school-students-and-teachers/do-the-maths-flagship-annual-event) outreach workshop
+---
+type: activity
+date: 2025-05-31
+when: T2 & T3 2025
+title: Co-organised and presented at the local fields reading group, with Blair Butler
+---
+type: activity
+date: 2025-02-15
+when: T1 2025
+title: Weekly presenter at the algebraic geometry reading group
+---
+type: hdr
+term: Term 3, 2026
+date: 2026-11-23
+title: Squares
+speaker: Siddharth Iyer (UNSW)
+abstract: A survey of square themed results, from Euler to the latest AI-generated results, and a question about what is left for the rest of us. No prior knowledge of squares is assumed.
+---
+type: hdr
+term: Term 3, 2026
+date: 2026-10-26
+title: How to Solve Chess II: Rise of the Machines
+speaker: [Leyao Zha](https://www.chess.com/member/lzha) (UNSW)
+abstract: In this talk, we will look at how the meaning of the phrase 'cheating in chess' turns from 'putting a man in a machine' to 'putting a machine in a man'.
+slides: https://drive.google.com/file/d/1Ibh3lb-VnbQnBAq0NbtUgHYX6vKpRZFB/view?usp=sharing
+---
+type: hdr
+term: Term 3, 2026
+date: 2026-10-12
+title: A Statisticians perspective of a Mathematicians perspective of Motorsports
+speaker: [Abraham Raya](https://www.linkedin.com/in/abrahamraya) (UNSW)
+abstract: Motorsport is overtaking, defending, split-second decision-making, and physics measured in real time on real tracks. It has real-world applications and real-world interpretations; with these come noise, randomness, and stochastic systems—the natural habitat of a statistician. So what better way to analyse it than from a pure mathematical perspective? In this talk, a statistician will trespass into the domain of pure mathematics, attempting to make sense of motorsport through carefully defined terminology. Everything will be presented in terms familiar to mathematicians: the problem statement, the methodology, and the interpretation. Misunderstood theorems, and questionable analogies are guaranteed. I do not apologise.
+slides: https://drive.google.com/file/d/1_41u1Vok17EeX_t7SSkWRnxpH9Y_jmdH/view?usp=sharing
+---
+type: hdr
+term: Term 3, 2026
+date: 2026-09-28
+title: Vertically parametrized systems and their applications
+speaker: [Joan Ferrer Rodríguez](https://www.math.ku.dk/english/staff/?pure=en/persons/763049) (University of Copenhagen)
+abstract: This talk is a brief introduction to the theory of vertically parametrized systems. These polynomial systems arise in the field of chemical reaction networks and are connected to polynomial optimization. After reviewing some of their properties for generic parameter values, I will end by describing ongoing work with Elisenda Feliu and Máté Telek about how to define discriminants over the positive orthant for such systems.
+slides: https://drive.google.com/file/d/1JdJqiJRqRKudEIfbU6aAzYt7Wh22p1w-/view?usp=sharing
+---
+type: hdr
+term: Term 3, 2026
+date: 2026-09-14
+title: Towards an isomorphism dichotomy for connected H-contraction-free and H-quotient-free graphs
+speaker: [Aaron Manning](https://aaronmanning.net/) (Oxford)
+abstract: The graph isomorphism problem is the decision problem that, given two graphs as input, asks whether they are isomorphic. It remains one of the few natural candidates for an NP-intermediate problem. One sensible approach is to consider a specific graph class and categorise the graph isomorphism problem on that class as either solvable in polynomial time or as hard as graph isomorphism in general. This talk is based on work from my master's thesis and presents progress towards a graph isomorphism dichotomy for connected H-contraction-free and H-quotient-free graphs. Here, H-contraction-free means that no graph isomorphic to H can be obtained by contracting edges only, while H-quotient-free analogously means that no graph isomorphic to H can be obtained by taking any quotient.
+---
+type: hdr
+term: Term 2, 2026
+date: 2026-07-27
+title: A mathematical history of neural networks
+speaker: Fabian Zehetgruber (TU Wien)
+abstract: In this talk, we trace the development of artificial neural networks from the first mathematical models of biological neurons in the 1940s to modern deep-learning architectures. Rather than focusing primarily on practical breakthroughs, we examine the mathematical ideas and results that helped shape the field. We begin with the McCulloch–Pitts neuron and Rosenblatt’s perceptron before discussing the emergence of multilayer feedforward networks. We then consider the development of stochastic gradient descent and backpropagation, viewing the latter as an efficient application of the chain rule. The talk also introduces the approximation theory of neural networks, including the universal approximation theorem and quantitative approximation results for deep ReLU networks. Along the way, we place these developments within the broader history of artificial intelligence, touching on periods of optimism, the AI winters, and several major practical successes.
+slides: https://drive.google.com/file/d/1-SwCT73vsvNg6I1pS0MJOuChxEJ47nQf/view?usp=sharing
+---
+type: hdr
+term: Term 2, 2026
+date: 2026-06-29
+title: Information Theory + Blackjack + Stonks = \$\$\$. . .
+speaker: Jacques du Plooy (UNSW)
+abstract: In 1948 Claude Shannon released his paper *A Mathematical Theory for Communication* laying the foundations of information theory, and in doing so birthed the digital age. At this time, Edward Thorp was making pipe bombs and blowing holes in the sides of cliffs. John L Kelly had just started his undergraduate studies in physics. Where do these stories meet?
+Option A: Bell Labs
+Option B: Vegas
+Option C: Wall Street
+The correct answer? All of the above. In this talk, I will tell you some of this story, and along with it some information theory, optimal play for blackjack, and how to weight your stock portfolio for MAXIMUM WEALTH using the Kelly Criterion.
+slides: https://drive.google.com/file/d/1-vwz4lBeVdUAX7NrA2udMIByGHMl0SMg/view?usp=sharing
+---
+type: hdr
+term: Term 2, 2026
+date: 2026-06-15
+title: Consequential cell suppression - a brief application of integer linear programming
+speaker: Rui Tong (UNSW)
+abstract: Government and health agencies often publish contingency tables on health counts, disaggregated by various attributes (e.g., region, age, diagnosis). Often small counts appear in the table, which is a perceived confidentiality risk, hence cell suppression is necessary. But the task is slightly non-trivial since marginal totals are also reported, thus omitted values could potentially be recalculated just from simple subtraction. Avoidance of this requires consequential suppression of further cells. We look at consequential suppression in very basic cases. The goal is simply to coerce this problem into something that an integer linear programming solver can digest. This talk is very minimal in mathematics; it is about as difficult as a second-year undergraduate mathematics assignment and is accessible to first-year audiences.
+slides: https://drive.google.com/file/d/11vOeDMAzN9B8xyyMHRgYaS2jpkESwpvx/view?usp=sharing
+---
+type: hdr
+term: Term 2, 2026
+date: 2026-06-01
+title: How to solve chess
+speaker: [Leyao Zha](https://www.chess.com/member/lzha) (UNSW)
+abstract: In 1912, Ernst Zermelo proved the determinism of the game of chess (now known as Zermelo's theorem), i.e., either White can force a win, or Black can force a win, or both sides can force a draw. The game-theory side of solving chess was further developed by mathematicians such as Dénes Kőnig, László Kalmár and John von Neumann. In the late 1940s, the concept of computer chess was introduced by Alan Turing and Claude Shannon. In 1970, Thomas Ströhlein (as part of his PhD thesis) applied dynamic programming and retrograde analysis to produce the first endgame database, consisting of optimal solutions for major types of endgames with ≤4 pieces on the board. His work has inspired the later work of endgame tablebases; EVERY chess endgame with 7 pieces or less was solved in 2012, and a partial solution for 8 pieces was published in February 2026. As an example, in the game Kasparov vs. the World, [the following position was reached](https://drive.google.com/file/d/1IZaLA_yHlFvm0xUbnMQ6VaD2D2d3gLqr/view?usp=sharing). Nowadays the endgame tablebases show that the black side (the World) has only two moves, Qd3 and Qd5, to hold a draw. However, the World played a losing move b4 (indicated by the arrow), and Garry Kasparov proceeded to find all the winning moves and defeats the World.
+slides: https://drive.google.com/file/d/1S2Hagcuuma0I7ZgvElCOPVyUoZjkcieK/view?usp=sharing
+---
+type: hdr
+term: Term 1, 2026
+date: 2026-04-13
+title: Predictability in ideal ocean models
+speaker: Kabir Agrawal (UNSW)
+abstract: In this talk, we discuss three ideal models of the ocean, focusing on the extension of the 2D quasi-geostrophic equation to surface QG and finite-depth QG dynamics. Lorenz discovered the sensitivity of non-linear systems subject to perturbations in initial conditions, commonly referred to as the butterfly effect. With better resolution, comes greater sources of error at small scales, making it difficult to predict ocean currents. We aim to see how these small scale errors cascade and saturate large scale dynamics, giving us a framework by which we can improve production level ocean models.
+---
+type: hdr
+term: Term 1, 2026
+date: 2026-03-30
+title: Monads in category theory
+speaker: Jerry Zhang (UNSW/Macquarie Uni)
+abstract: "Monads are monoid objects in the category of endofunctors", is definitely one of the definitions of all time. It is (obviously) not that helpful as a first introduction, although it does become good — eventually. Aimed at an undergraduate level, this talk will try to give a good introduction to the topic of monads — a surface level exploration to the key theory. We will show that monads which exist "in nature" often come as a way to borrow structure from another category. Alongside many free forgetful adjunctions give very well-behaved monadic structure over sets. At the end, we will give some examples of different flavours, leveraging the more general aspects in its definition.
+slides: https://drive.google.com/file/d/130b7YaiGMn7rWTnyVgRDeWxIoW4DerjS/view?usp=sharing
+---
+type: hdr
+term: Term 1, 2026
+date: 2026-03-16
+title: How do we study a field?
+speaker: Dominic Matan (UNSW)
+abstract: Fields such as the rational numbers, real numbers, complex numbers, and finite fields appear early in our mathematical careers. To do any meaningful systematic study of these objects, we are rapidly led to the study of field extensions. For finite extensions, two complementary viewpoints dominate: algebraic number theory studies an extension through its “integral models” such as rings of integers, and Galois theory studies it through its symmetries. For infinite extensions, these ideas must be broadened. The arithmetic viewpoint leads to geometric models, replacing rings of integers with algebraic varieties, while the symmetry viewpoint leads to the study of birational automorphisms. In this talk, we will show how even seemingly simple questions about infinite field extensions naturally lead us to consider vast families of geometric models and the many interesting transformations between them.
+slides: files/2026-03-hdr-seminar-slides.pdf
+---
+type: hdr
+term: Term 1, 2026
+date: 2026-03-02
+title: How to make \$0 on average at the casino
+speaker: Dante Burn (UNSW)
+abstract: This talk is about martingales. We will see how basic probability theory can be used to model betting strategies for fair games of chance, with the martingale betting strategy as an example. This will lead us into an introductory discussion of the martingale Hardy spaces: explaining why they are interesting, and comparing them with the $L^p$ function spaces. No prior knowledge is required for this talk.
+slides: https://drive.google.com/file/d/180Ai2Fq66IzBA55R7ICWgTCO1otXg36S/view?usp=sharing
+---
+type: hdr
+term: Term 3, 2025
+date: 2025-09-29
+speaker: [Aaron Manning](https://aaronmanning.net/) (UNSW)
+abstract: We all LOVE LaTeX right? Right?? Well we love the high quality output, we love that it is free and open source, we love that it is plain text and thus very easy to share, collaborate on, and version control, and we love that there are tools both for running it locally and in the web. What we don't love is the cryptic error messages (underfull HBOX badness 1000, like what the heck is that?), the verbose syntax, the long compile times on big documents, and the lack of reproducible builds depending on package availability. Well guess what, there is now an alternative! (I feel like I'm writing an infomercial here). Typst started as a CS masters thesis project, but has turned into an open source project and company, and I am one of the many people who is using and contributing to it in the hopes that one day it will be an ubiquitous an LaTeX. This talk will include an introduction to and demo of Typst, with particular focus on why mathematicians may want to consider it as an alternative to LaTeX to improve their workflow without compromising on the quality of their typesetting. Interruptions with questions are highly encouraged!
+---
+type: hdr
+term: Term 2, 2025
+date: 2025-08-04
+title: Bundles of Fun
+speaker: Stanley Luk (UTS)
+abstract: Fibre bundles are a ubiquitous object appearing across many aspects of topology, geometry, and especially mathematical physics. One that serves so many varied purposes that it is the foundation of many structures and theories in these fields. From the idea of a fibre bundle one can: build more complicated topological spaces from simpler ones, generalise the graph of a function on a manifold, describe cleanly much of quantum physics, and more. In this talk, we aim to present a bestiary of fibre bundles, giving many simple examples that will serve to demonstrate the main uses of fibre bundles in a number of places. There will be one central definition, no real theorems, and lots of pictures for visualisation with the goal being to impart to you a useful intuition of what a fibre bundle is. (Especially for those who haven't heard of it before.)
+slides: https://drive.google.com/file/d/1Er_jughFPXJPqiLwQn1eOfjOtUuKiNC0/view?usp=sharing
+---
+type: hdr
+term: Term 2, 2025
+date: 2025-07-28
+title: Compactifications and continuous functions
+speaker: Leyao Zha (UNSW)
+abstract: Given the open interval $(0,2\pi)$, we can form its one-point compactification $S^1$, a circle, with an embedding $(0,2\pi)\to S^1$ given by the complex exponential $e^{ix}$. Given a continuous function on $(0,2\pi)$, if its limit at $0$ and $2\pi$ exist and agree, then it naturally extends to a continuous function on $S^1$. The aim of the talk is to explain the duality between topological space and continuous functions on the space, compactification and extension of continuous functions, just like the example above. In particular, we will look at the Stone–Čech compactification, the 'largest' compactification of a space in which every continuous function extends.
+---
+type: hdr
+term: Term 2, 2025
+date: 2025-07-21
+title: Primes in sparse sequences
+speaker: Chip Corrigan (UNSW)
+abstract: We discuss some progress on problems concerning the distribution of primes in sparse sequences.
+slides: https://drive.google.com/file/d/1DFZcKA9pyaLqxJMJbMCH9S379zYj_O18/view?usp=sharing
+---
+type: hdr
+term: Term 2, 2025
+date: 2025-06-30
+title: Constructing elliptic curves of 'high' rank
+speaker: Blair Butler (USYD)
+abstract: Elliptic curves are a central object of study in number theory. In this talk we introduce their group structure. Perhaps the most explored, yet least understood aspect of elliptic curves is their rank, that is, the number of free generators of the group. In an attempt to construct elliptic curves with higher and higher rank, we are naturally lead to investigate elliptic curves with coefficients defined over function fields, that is, elliptic surfaces.
+slides: https://drive.google.com/file/d/1sccNL3dTGCpYFLjGUTytBzU7uTe7MVza/view?usp=sharing
+---
+type: hdr
+term: Term 2, 2025
+date: 2025-06-23
+title: A practical primer in the probabilistic method
+speaker: Nye Taylor (UNSW)
+abstract: Of all the tools in the combinatorialists’ bag of tricks, the probabilistic method is perhaps the most magical. This talk gives a quick introduction via a few short proofs from ‘The Book.’ (“You don't have to believe in God, but you should believe in The Book.”) No prior knowledge is assumed.
+slides: https://drive.google.com/file/d/1NSxHbKuj6NTVIYii0NVeIvah2kCkxjrN/view?usp=sharing
+---
+type: hdr
+term: Term 2, 2025
+date: 2025-06-16
+title: Ribbon Categories and Reshetikhin-Turaev Invariants
+speaker: [Thomas Dunmore](https://8426thmy.github.io/) (UNSW)
+abstract: In the late 80's, Witten constructed a family of invariants of knots and 3-manifolds from special kinds of topological quantum field theories. Among these invariants were the then recently-discovered Jones polynomial and its generalizations. Shortly afterwards, Reshetikhin and Turaev offered a more mathematical formulation of Witten's construction in terms of ribbon graphs coloured by representations of quantum groups. The aim of this talk is to explain Reshetikhin and Turaev's diagrammatic approach with classical vector spaces as the running example. Given time, the Jones polynomial may make an appearance at the end.
+slides: https://drive.google.com/file/d/1Erlhme-4YrleTMY5lMinSU7D-3prO-lp/view?usp=sharing
+---
+type: hdr
+term: Term 2, 2025
+date: 2025-06-02
+title: Solving the Ising model with combinatorics
+speaker: Laura Stemmler (UNSW)
+abstract: Understanding phase transitions—sudden changes in the macroscopic behavior of a system—is a central goal of statistical mechanics. The two-dimensional Ising model is a foundational model in statistical physics and a rare example of an exactly solvable model for an extended system with a phase transition. In this talk, we explore a combinatorial approach to solving the 2D Ising model by mapping the partition function to a problem of counting perfect matchings on a graph.
+---
+type: hdr
+term: Term 1, 2025
+date: 2025-04-14
+title: Geometric flows - the pretty picture
+speaker: [Patrick Donovan](https://sites.google.com/view/patrick-donovan/home) (UNSW)
+abstract: Differential geometry is the study of the geometry of smooth spaces. It is a rich area of mathematics, dating back to at least the time of ancient Greek mathematics, revitalised through the invention of calculus and reformulated in terms of intrinsic geometry through the foundational work of Gauss and Riemann. A modern focus on differential geometry is geometric analysis - the study of the intimate relationship between the geometry and topology of a space and the solutions to partial differential equations over that space. In the twenty-first century, the most success within geometric analysis, and differential geometry more generally, has been via the analysis of geometric flows. By flowing the geometry of a space in a natural way, many deep results are achievable. We shall see an introduction to, and intuition of, the Ricci flow on surfaces and how it generalises to higher dimensions. This allows us to see a very coarse overview of the proof of the crowning jewel of geometric analysis in the last 25 years - the resolution to the Poincare conjecture and more general Thurston's geometrization conjecture.
+slides: https://drive.google.com/file/d/1WtgGDbfpRNbogXAtrMZyBGFd-TqUm0DM/view?usp=sharing
+---
+type: hdr
+term: Term 1, 2025
+date: 2025-04-07
+title: The Banach-Tarski paradox and amenability
+speaker: [Daniel Dunmore](https://delphinoid.github.io/index.html) (UNSW)
+abstract: The Banach-Tarski paradox is a well-known result from set-theoretic geometry, being one of the more bizarre mathematical curiosities of the last century or so. Acting as a stepping stone between the paradoxes of Hausdorff and von Neumann, it tells us that any closed ball in three dimensional space can be decomposed into two exact copies of itself using only finitely many rotations and translations. In this talk, I would like to give an overview of this famous result, as well as - if time permits - its surprising connections to ergodic theory, operator algebras and algebraic topology via the notion of amenability.
+slides: https://drive.google.com/file/d/18Lwt3on0rd9lvlYas9E_ac73X5vMOEHO/view?usp=sharing
+---
+type: hdr
+term: Term 1, 2025
+date: 2025-03-31
+title: Graph colouring, SO(3) webs and the B1 invariant
+speaker: [Victor Zhang](https://dustbringer.github.io/) (UNSW)
+abstract: We define a diagrammatic gadget equivalent to SO(3) representations and explore its relation to graph colouring. Within this, we may uncover a knot invariant that is to this diagrammatic category as the Jones polynomial is to the Temperley-Lieb algebra.
+slides: https://drive.google.com/file/d/15r_AT_iaJpc6VkuUGrqtU7kOGdN99TRZ/view?usp=sharing
+---
+type: hdr
+term: Term 1, 2025
+date: 2025-03-17
+title: A tour of social choice theory
+speaker: [Aaron Manning](https://aaronmanning.net/) (UNSW)
+abstract: Social choice theory is a branch of economics concerned with the ways in which a group of individuals can make a collective decision, such as in an election. In the 1950s, interest in social choice theory amongst mathematicians grew, leading to proofs of some unexpected and sometimes unfortunate truths about our ability to run the ideal election. This talk is a tour of some of the major results in social choice theory, the formalisms and proofs of which are of a set theoretic and combinatorial flavour. No specific domain knowledge will be assumed.
+slides: https://drive.google.com/file/d/1LLQY-NK-OSJCba6BtbW-QZfI2LMVmOXX/view?usp=sharing
+---
+type: hdr
+term: Term 1, 2025
+date: 2025-03-10
+title: Jones technology and applications
+speaker: [Ryan Seelig](https://sites.google.com/view/ryanseelig/) (UNSW)
+abstract: We continue to explore the work of fields medallist Vaughan Jones. This time, we will start from quantum field theory and end up rebooting knot theory using Richard Thompson's group F instead of the braid groups. Minimal knowledge will be assumed. All are welcome.
+slides: https://drive.google.com/file/d/1BtNB6-_505h_uzm8KxkA2F06bllZYeTM/view?usp=sharing
+---
+type: hdr
+term: Term 1, 2025
+date: 2025-03-03
+title: Classifying algebraic curves and surfaces
+speaker: Dominic Matan (UNSW)
+abstract: One of the ultimate goals of algebraic geometry is the attempt to classify all geometric objects obtained by systems of polynomials up to some notion of “isomorphism.” In practice, this is too difficult and so we must loosen some conditions to say anything meaningful. In this talk, I will give a very rough outline of what classification theory looks like in the case of algebraic curves and surfaces (over the complex numbers) using the weaker notion of “birational equivalence.” Minimal knowledge is assumed, and all are welcome!
+slides: files/2025-03-phd-masters-seminar-slides.pdf
+---
+type: hdr
+term: Term 1, 2025
+date: 2025-02-24
+title: This idiots introduction to the Jones Polynomial
+speaker: [Joseph Baine](https://web.maths.unsw.edu.au/~jbaine/) (UNSW)
+abstract: In this talk I’ll introduce the Jones Polynomial, which is a beautiful invariant of knots. I’ll explain how you can compute it, and a bit of what’s happening under the hood. Minimal knowledge will be assumed. All are welcome.
+---
+type: mmp
+term: Term 3, 2026
+date: 2026-12-08
+title: Kawamata–Viehweg vanishing
+speaker: Chris Zeng
+abstract: In this talk I will discuss Kawamata-Viehweg vanishing, a generalisation of the Kodaira vanishing theorem. In the course of the proof I will discuss generalisations of the hodge decomposition for non compact and singular varieties.
+---
+type: mmp
+term: Term 3, 2026
+date: 2026-11-24
+title: Abundance for surfaces and the Miyaoka-Yau inequality
+speaker: Chris Zeng
+abstract: I will first talk about abundance for surfaces. This is proved using algebraic geometry. Then I will talk about the Miyaoka-Yao inequality, which is used in abundance. This is proved using differential geometry.
+---
+type: mmp
+term: Term 3, 2026
+date: 2026-11-10
+title: Classification of two-dimensional minimal models
+speaker: Junjie Chen
+abstract: Follow up from Dom's talk, we know the "best" model in each birational class is either a minimal model or a Mori fiber space, in this talk, I will introduce the classification theory of minimal models. I will start by reviewing some cohomological tools, including the Riemann-Roch, Serre Duality, and the adjunction formula, then we talk about Kodaira dimension $\kappa$ and the Iitaka fibration. For $\kappa=0$ case, they can be classified into four main classes: K3 surfaces, Enrique surfaces, abelian surfaces and bielliptic surfaces. For $\kappa=1$ case, we will prove they are elliptic fibrations. For $\kappa=2$ case, they are surfaces of general type, we will describe the configuration of the exceptional curves and their connection with ADE Dynkin diagrams. In this talk, we will mainly focus on the $\kappa>0$ case.
+notes: https://drive.google.com/file/d/1k1WHrUhSpMTlRo6YvnFPXCZ-ycaKehzH/view?usp=sharing
+---
+type: mmp
+term: Term 3, 2026
+date: 2026-10-27
+title: The cone and contraction theorems for surfaces
+speaker: Dominic Matan (UNSW)
+abstract: Surfaces are hard to classify up to isomorphism, not least because there are often no non-constant morphisms between them at all. We motivate birational classification instead, and then introduce the minimal model program for surfaces: first naively, by contracting $(-1)$-curves, and then through the cone of curves. Time permitting, we prove the cone and contraction theorems using the rationality and basepoint-freeness theorems. Finally, we explain how extremal contractions lead to a minimal model or a Mori fibre space as a “best” model in each birational class.
+notes: files/cone-and-contraction-theorems-notes.pdf
+---
+type: teaching
+date: 2026-09-15
+when: T3 2026
+title: MATH2701 Algebra and Analysis: assignment marking
+---
+type: teaching
+date: 2026-02-15
+when: T1 2026
+title: MATH3711 Higher Algebra and MATH5706 Modern Algebra: tutor
+---
+type: teaching
+date: 2025-09-15
+when: T3 2025
+title: MATH2069 Mathematics 2A: tutor; MATH2701 Algebra and Analysis: assignment marking
+---
+type: teaching
+date: 2025-02-15
+when: T1 2025
+title: MATH1141 Higher Mathematics 1A and MATH2019 Engineering Mathematics 2E: tutor; Mathematics Drop-in Centre tutor
+---
+type: teaching
+date: 2024-09-15
+when: T3 2024
+title: Mathematics Drop-in Centre tutor; Nura Gili Indigenous Programs (ITP) tutor; private tutoring
+---
+type: teaching
+date: 2024-06-01
+when: T2 2024
+title: MATH1231 Mathematics 1B: tutor; Mathematics Drop-in Centre tutor; Nura Gili Indigenous Programs (ITP) tutor; private tutoring
+---
+type: teaching
+date: 2024-02-15
+when: T1 2024
+title: Mathematics Drop-in Centre tutor; private tutoring
