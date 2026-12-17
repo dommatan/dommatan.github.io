@@ -347,105 +347,147 @@
 <div class="page" id="p-secret">
   <p class="secret-h">You found a secret!</p>
   <p class="secret-sub"><span class="blink">★</span> Congratulations, you clicked a fake window button <span class="blink">★</span></p>
-  <div class="cvwrap"><canvas id="ramcv" width="480" height="480" aria-label="Animated picture of the ramification of the quaternion algebra (x, y) on the projective plane"></canvas></div>
+  <div class="cvwrap"><canvas id="ramcv" width="480" height="480" aria-label="Animated picture of a conic and a cubic in the plane meeting in six points, with a double cover floating above the conic and a cyclic four-fold cover floating above the cubic"></canvas></div>
   <div class="resbox" id="resbox" aria-live="polite">Loading ramification data&hellip;</div>
   <div class="secret-txt">
-    <p>Here is the quaternion algebra $\alpha = (x, y)_2$ over $K = \mathbb{C}(x, y) = \mathbb{C}(\mathbb{P}^2)$, with $x = X/Z$, $y = Y/Z$. It ramifies on the triangle of lines $XYZ = 0$. Along each line $C$, its residue $\partial_C(\alpha) \in H^1(\mathbb{C}(C), \mathbb{Q}/\mathbb{Z})$ is a double cover of $C$, branched at the two nodes of the triangle that lie on $C$:</p>
-    <p style="text-align:center">$\partial_{X=0}(\alpha) = [Y/Z]$, &nbsp; $\partial_{Y=0}(\alpha) = [X/Z]$, &nbsp; $\partial_{Z=0}(\alpha) = [Y/X]$.</p>
-    <p>The picture is a cartoon of $\mathbb{P}^2(\mathbb{R})$ as a disc with antipodal boundary points identified, so the boundary circle is the line at infinity $Z = 0$. Each pair of twisting strands is a residue double cover. Its two sheets come together at the nodes, which are the branch points. The Artin–Mumford sequence</p>
-    $$0 \to \operatorname{Br}(\mathbb{P}^2) \to \operatorname{Br}(K) \xrightarrow{\ \partial\ } \bigoplus_{C} H^1(\mathbb{C}(C), \mathbb{Q}/\mathbb{Z}) \to \bigoplus_{p} \mu^{-1} \to \mu^{-1} \to 0$$
-    <p>and $\operatorname{Br}(\mathbb{P}^2) = 0$ together say that $\alpha$ is completely determined by this picture. Hover over (or tap) a line to read off its residue.</p>
+    <p>Here is a Brauer class $\alpha \in \operatorname{Br}(\mathbb{C}(\mathbb{P}^2))$ ramified along a smooth conic $C$ (red) and a smooth cubic $E$ (cyan), which meet transversally in $6$ points. Floating above each curve is its residue cover. Over $C$ it is a connected $\mathbb{Z}/2$-cover, the double cover of $C \cong \mathbb{P}^1$ branched at the $6$ points of $C \cap E$ (a curve of genus $2$). Over $E$ it is a connected $\mathbb{Z}/4$-cover, ramified with index $2$ at those same $6$ points and nowhere else (a curve of genus $7$). The sheets turn by the action of the deck group.</p>
+    <p>The Artin–Mumford sequence</p>
+    $$0 \to \operatorname{Br}(\mathbb{P}^2) \to \operatorname{Br}(\mathbb{C}(\mathbb{P}^2)) \xrightarrow{\ \partial\ } \bigoplus_{D} H^1(\mathbb{C}(D), \mathbb{Q}/\mathbb{Z}) \to \bigoplus_{p} \mu^{-1} \to \mu^{-1} \to 0$$
+    <p>forces this branching. At each $p \in C \cap E$ the ramification of $\partial_C(\alpha)$ and $\partial_E(\alpha)$ at $p$ must cancel in $\mathbb{Q}/\mathbb{Z}$. So wherever the two sheets over $C$ come together, the four sheets over $E$ must come together in pairs (ramification index exactly $2$), and at points of $E$ off $C$ the cover of $E$ cannot branch at all. Since $\operatorname{Br}(\mathbb{P}^2) = 0$, this pair of covers determines $\alpha$ completely.</p>
     <p class="muted" style="text-align:center">Click any <b>×</b>, <b>_</b> or <b>□</b> to escape.</p>
   </div>
 <script>
 {
   const cv = document.getElementById("ramcv"), ctx = cv.getContext("2d"), box = document.getElementById("resbox");
-  const curves = [
-    { name: "X = 0", col: "#ff3b5c", res: "Y/Z", nodes: "[0:0:1] and [0:1:0]" },
-    { name: "Y = 0", col: "#2de2ff", res: "X/Z", nodes: "[0:0:1] and [1:0:0]" },
-    { name: "Z = 0  (line at infinity)", col: "#ffd400", res: "Y/X", nodes: "[1:0:0] and [0:1:0]" },
+  const RED = [255, 59, 92], CYAN = [45, 226, 255];
+  const info = [
+    { name: "C, a smooth conic", res: "∂<sub>C</sub>(α) ∈ H¹(ℂ(C), ℤ/2)", cov: "double cover of C ≅ ℙ¹, branched at the 6 points of C ∩ E (genus 2)" },
+    { name: "E, a smooth cubic", res: "∂<sub>E</sub>(α) ∈ H¹(ℂ(E), ℤ/4)", cov: "cyclic 4-fold cover of E, ramified with index 2 over C ∩ E (genus 7)" },
   ];
-  let W = 480, run = false, t0 = performance.now(), hover = -1, raf = 0;
+  let W = 480, run = false, t0 = performance.now(), raf = 0;
   const size = () => {
     const d = Math.min(window.devicePixelRatio || 1, 2), w = cv.clientWidth || 480;
     cv.width = Math.round(w * d); cv.height = Math.round(w * d); W = w;
     ctx.setTransform(d, 0, 0, d, 0, 0);
   };
-  const strand = (pts, col, alpha, wdt) => {
-    ctx.beginPath(); pts.forEach(([x, y], i) => i ? ctx.lineTo(x, y) : ctx.moveTo(x, y));
-    ctx.strokeStyle = col; ctx.globalAlpha = alpha; ctx.lineWidth = wdt; ctx.stroke(); ctx.globalAlpha = 1;
+  // ---- the curves in the plane z = 0 ----
+  const A = 1.15, B = 0.55, S = 1.9, Cc = 0.9;          // conic x²/A² + y²/B² = 1; cubic y = S(x³ - Cc·x)
+  const conicPt = th => [A * Math.cos(th), B * Math.sin(th)];
+  const conicNrm = th => { const nx = Math.cos(th) / A, ny = Math.sin(th) / B, l = Math.hypot(nx, ny); return [nx / l, ny / l]; };
+  const cub = x => S * (x * x * x - Cc * x);
+  const cubNrm = x => { const d = S * (3 * x * x - Cc), l = Math.hypot(1, d); return [-d / l, 1 / l]; };
+  const XMAX = 1.17;
+  // the 6 intersection points, found numerically along the cubic
+  const F = x => (x * x) / (A * A) + (cub(x) * cub(x)) / (B * B) - 1;
+  const roots = [];
+  for (let i = 0, M = 4000; i < M; i++) {
+    let a = -XMAX + 2 * XMAX * i / M, b = a + 2 * XMAX / M;
+    if (F(a) * F(b) <= 0) { for (let j = 0; j < 40; j++) { const m = (a + b) / 2; if (F(a) * F(m) <= 0) b = m; else a = m; } roots.push((a + b) / 2); }
+  }
+  const pts = roots.map(x => [x, cub(x)]);
+  const thetas = pts.map(([x, y]) => Math.atan2(y / B, x / A));
+  // "radius" of each cover: vanishes exactly at the branch points
+  const wConic = th => { let p = 1; thetas.forEach(t => { p *= Math.min(1, Math.abs(Math.sin((th - t) / 2)) / 0.35); }); return Math.pow(p, 1 / 2.5); };
+  const wCub = x => { let p = 1; roots.forEach(r => { p *= Math.min(1, Math.abs(x - r) / 0.3); }); return Math.pow(p, 1 / 2.5); };
+  let wcMax = 0; for (let i = 0; i < 400; i++) wcMax = Math.max(wcMax, wConic(2 * Math.PI * i / 400));
+  // ---- camera ----
+  let yaw = 0, cy = 0, cs = 0;
+  const PITCH = 0.62, cp = Math.cos(PITCH), sp = Math.sin(PITCH), DIST = 4.2;
+  const proj = (x, y, z) => {
+    const xr = x * cy - y * cs, yr = x * cs + y * cy;
+    const depth = yr * cp - z * sp + DIST, f = (W * 0.86) / depth;
+    return [W / 2 + xr * f, W * 0.66 - (z * cp + yr * sp) * f, depth];
   };
+  const segs = [];
+  const addPath = (P, col, alpha, wdt, glow) => {
+    for (let i = 1; i < P.length; i++) segs.push([P[i - 1], P[i], (P[i - 1][2] + P[i][2]) / 2, col, alpha, wdt, glow]);
+  };
+  const rgba = (c, a) => `rgba(${c[0]},${c[1]},${c[2]},${a})`;
   const draw = (now) => {
-    const T = (now - t0) / 1000, c = W / 2, R = W * 0.40, A = W * 0.045;
+    const T = (now - t0) / 1000;
+    yaw = 0.32 * Math.sin(T * 0.17); cy = Math.cos(yaw); cs = Math.sin(yaw);
     ctx.fillStyle = "#05031a"; ctx.fillRect(0, 0, W, W);
-    // twinkly background
-    for (let i = 0; i < 60; i++) {
+    for (let i = 0; i < 70; i++) {
       const x = (i * 97.3) % W, y = (i * 57.9 + i * i) % W, b = 0.3 + 0.7 * Math.abs(Math.sin(T * 1.3 + i));
       ctx.fillStyle = `rgba(255,255,255,${b * 0.6})`; ctx.fillRect(x, y, 1.5, 1.5);
     }
-    // disc
-    const g = ctx.createRadialGradient(c, c, R * 0.1, c, c, R);
-    g.addColorStop(0, "#1b1460"); g.addColorStop(1, "#0c0838");
-    ctx.fillStyle = g; ctx.beginPath(); ctx.arc(c, c, R, 0, 2 * Math.PI); ctx.fill();
-    const auto = Math.floor(T / 3.2) % 3, act = hover >= 0 ? hover : auto;
-    const N = 160;
-    // each curve: base path + two sheets of the residue cover
-    for (let k = 0; k < 3; k++) {
-      const on = k === act, cc = curves[k].col, base = [], s1 = [], s2 = [];
-      for (let i = 0; i <= N; i++) {
-        let px, py, nx, ny, amp;
-        if (k < 2) {                       // diameters, t in [-1,1]; branch points at t = 0 and t = ±1 (identified)
-          const t = -1 + 2 * i / N;
-          if (k === 0) { px = c; py = c - t * R; nx = 1; ny = 0; } else { px = c + t * R; py = c; nx = 0; ny = 1; }
-          amp = Math.abs(Math.sin(Math.PI * t));
-        } else {                            // boundary circle; branch points at angles 0, pi/2, pi, 3pi/2
-          const th = 2 * Math.PI * i / N;
-          px = c + R * Math.cos(th); py = c + R * Math.sin(th); nx = Math.cos(th); ny = Math.sin(th);
-          amp = Math.abs(Math.sin(2 * th));
-        }
-        const ph = 2.2 * T + k * 2.1, off = A * amp * Math.cos(ph) * (on ? 1.35 : 0.8);
-        base.push([px, py]); s1.push([px + nx * off, py + ny * off]); s2.push([px - nx * off, py - ny * off]);
-      }
-      const front = Math.sin(2.2 * T + k * 2.1) > 0;
-      strand(base, cc, on ? 0.35 : 0.18, 1.5);
-      ctx.shadowColor = cc; ctx.shadowBlur = on ? 14 : 4;
-      strand(front ? s2 : s1, cc, on ? 0.45 : 0.25, on ? 2 : 1.2);
-      strand(front ? s1 : s2, on ? "#ffffff" : cc, on ? 1 : 0.6, on ? 3 : 1.6);
-      ctx.shadowBlur = 0;
+    // the plane
+    const PX = 1.75, PY = 1.15, corners = [[-PX, -PY], [PX, -PY], [PX, PY], [-PX, PY]].map(([x, y]) => proj(x, y, 0));
+    ctx.beginPath(); corners.forEach(([x, y], i) => i ? ctx.lineTo(x, y) : ctx.moveTo(x, y)); ctx.closePath();
+    ctx.fillStyle = "rgba(40,30,140,0.45)"; ctx.fill(); ctx.strokeStyle = "rgba(150,140,255,0.9)"; ctx.lineWidth = 1.5; ctx.stroke();
+    ctx.strokeStyle = "rgba(150,140,255,0.13)"; ctx.lineWidth = 1;
+    for (let g = -6; g <= 6; g++) {
+      let a = proj(g * PX / 6, -PY, 0), b = proj(g * PX / 6, PY, 0); ctx.beginPath(); ctx.moveTo(a[0], a[1]); ctx.lineTo(b[0], b[1]); ctx.stroke();
+      if (Math.abs(g) <= 4) { a = proj(-PX, g * PY / 4, 0); b = proj(PX, g * PY / 4, 0); ctx.beginPath(); ctx.moveTo(a[0], a[1]); ctx.lineTo(b[0], b[1]); ctx.stroke(); }
     }
-    // nodes (branch points), boundary ones drawn as antipodal pairs
-    const nodes = [[c, c, [0, 1]], [c, c - R, [0, 2]], [c, c + R, [0, 2]], [c - R, c, [1, 2]], [c + R, c, [1, 2]]];
-    nodes.forEach(([x, y, ks], i) => {
-      const lit = ks.includes(act), r = (lit ? 6 : 4) + 1.5 * Math.sin(T * 5 + i);
-      ctx.beginPath(); ctx.arc(x, y, r, 0, 2 * Math.PI);
-      ctx.fillStyle = lit ? "#ffffff" : "#bbbbff"; ctx.shadowColor = "#fff"; ctx.shadowBlur = lit ? 18 : 6; ctx.fill(); ctx.shadowBlur = 0;
+    const act = Math.floor(T / 4.5) % 2, N = 220;
+    segs.length = 0;
+    // base curves
+    const baseC = [], baseE = [];
+    for (let i = 0; i <= N; i++) { const th = 2 * Math.PI * i / N, [x, y] = conicPt(th); baseC.push(proj(x, y, 0)); }
+    for (let i = 0; i <= N; i++) { const x = -XMAX + 2 * XMAX * i / N; baseE.push(proj(x, cub(x), 0)); }
+    addPath(baseC, RED, act === 0 ? 1 : 0.75, act === 0 ? 2.6 : 2, 8);
+    addPath(baseE, CYAN, act === 1 ? 1 : 0.75, act === 1 ? 2.6 : 2, 8);
+    // Z/2 cover over the conic: sheets k = 0,1 at  w·e^{i(φ + kπ)}  in the (up, normal) plane
+    const HC = 1.4, RC = 0.17, phC = 0.9 * T;
+    for (let k = 0; k < 2; k++) {
+      const P = [];
+      for (let i = 0; i <= N; i++) {
+        const th = 2 * Math.PI * i / N, [x, y] = conicPt(th), [nx, ny] = conicNrm(th), r = RC * wConic(th) / wcMax, a = phC + 2 * th + k * Math.PI;
+        P.push(proj(x + nx * r * Math.sin(a), y + ny * r * Math.sin(a), HC + r * Math.cos(a)));
+      }
+      addPath(P, RED, act === 0 ? 1 : 0.7, act === 0 ? 2.4 : 1.7, act === 0 ? 14 : 6);
+    }
+    // Z/4 cover over the cubic: sheet k at  w·e^{i(φ + kπ/2)} + ρ·e^{i(2φ + kπ)}.
+    // Rotating φ by π/2 sends sheet k to sheet k+1 (the deck generator); where w = 0, sheets k and k+2 coincide (index 2).
+    const HE = 0.55, RE = 0.13, RHO = 0.05, phE = 0.7 * T;
+    for (let k = 0; k < 4; k++) {
+      const P = [];
+      for (let i = 0; i <= N; i++) {
+        const x = -XMAX + 2 * XMAX * i / N, [nx, ny] = cubNrm(x), w = RE * wCub(x);
+        const tw = 2.2 * x, a1 = phE + tw + k * Math.PI / 2, a2 = 2 * (phE + tw) + k * Math.PI;
+        const u = w * Math.cos(a1) + RHO * Math.cos(a2), v = w * Math.sin(a1) + RHO * Math.sin(a2);
+        P.push(proj(x + nx * v, cub(x) + ny * v, HE + u));
+      }
+      addPath(P, CYAN, act === 1 ? 1 : 0.7, act === 1 ? 2.2 : 1.5, act === 1 ? 14 : 6);
+    }
+    // draw everything back to front
+    segs.sort((s, t) => t[2] - s[2]);
+    ctx.lineCap = "round";
+    for (const [p, q, d, col, al, wd, gl] of segs) {
+      const fade = Math.max(0.35, Math.min(1, 1.25 - (d - DIST) * 0.55));
+      ctx.strokeStyle = rgba(col, al * fade); ctx.lineWidth = wd; ctx.shadowColor = rgba(col, 1); ctx.shadowBlur = gl;
+      ctx.beginPath(); ctx.moveTo(p[0], p[1]); ctx.lineTo(q[0], q[1]); ctx.stroke();
+    }
+    ctx.shadowBlur = 0;
+    // the 6 points of C ∩ E, with dashed fibres up to the branch points of both covers
+    pts.forEach(([x, y], i) => {
+      const b0 = proj(x, y, 0), b2 = proj(x, y, HC), [nx, ny] = cubNrm(x), a2 = 2 * (phE + 2.2 * x);
+      const e1 = proj(x + nx * RHO * Math.sin(a2), y + ny * RHO * Math.sin(a2), HE + RHO * Math.cos(a2));
+      const e2 = proj(x - nx * RHO * Math.sin(a2), y - ny * RHO * Math.sin(a2), HE - RHO * Math.cos(a2));
+      ctx.setLineDash([3, 4]); ctx.strokeStyle = "rgba(255,255,255,0.6)"; ctx.lineWidth = 1.2;
+      ctx.beginPath(); ctx.moveTo(b0[0], b0[1]); ctx.lineTo(b2[0], b2[1]); ctx.stroke(); ctx.setLineDash([]);
+      const r = 3.6 + 1.3 * Math.sin(T * 4 + i);
+      [[b0, "#ffffff", r], [b2, "#ffd0d8", r], [e1, "#d0f8ff", r * 0.8], [e2, "#d0f8ff", r * 0.8]].forEach(([b, c, rr]) => {
+        ctx.beginPath(); ctx.arc(b[0], b[1], rr, 0, 2 * Math.PI); ctx.fillStyle = c; ctx.shadowColor = "#fff"; ctx.shadowBlur = 14; ctx.fill();
+      });
+      ctx.shadowBlur = 0;
     });
     // labels
-    ctx.font = `bold ${Math.round(W / 30)}px "Courier New", monospace`; ctx.textAlign = "center";
-    ctx.fillStyle = curves[0].col; ctx.fillText("X=0", c + W * 0.06, c - R * 0.55);
-    ctx.fillStyle = curves[1].col; ctx.fillText("Y=0", c + R * 0.55, c - W * 0.035);
-    ctx.fillStyle = curves[2].col; ctx.fillText("Z=0", c + R * 0.78, c - R * 0.78);
-    ctx.fillStyle = "#ffffff"; ctx.globalAlpha = 0.75; ctx.font = `${Math.round(W / 38)}px "Courier New", monospace`;
-    ctx.fillText("Ram(α) = {XYZ = 0}  ⊂  ℙ²", c, W - W * 0.035); ctx.globalAlpha = 1;
+    ctx.font = `bold ${Math.round(W / 30)}px "Courier New", monospace`; ctx.textAlign = "left";
+    const lc = proj(-A - 0.1, 0, HC + 0.2), le = proj(-XMAX - 0.1, cub(-XMAX), HE + 0.05), lb = proj(-PX + 0.1, -PY + 0.12, 0);
+    ctx.fillStyle = rgba(RED, 1); ctx.fillText("ℤ/2", lc[0] - W * 0.06, lc[1]);
+    ctx.fillStyle = rgba(CYAN, 1); ctx.fillText("ℤ/4", le[0] - W * 0.07, le[1]);
+    ctx.fillStyle = "#ffffff"; ctx.globalAlpha = 0.8; ctx.fillText("ℙ²", lb[0], lb[1]); ctx.globalAlpha = 1;
+    ctx.font = `${Math.round(W / 38)}px "Courier New", monospace`; ctx.textAlign = "center"; ctx.fillStyle = "#ffffff"; ctx.globalAlpha = 0.75;
+    ctx.fillText("Ram(α) = C ∪ E,   #(C ∩ E) = 6", W / 2, W - W * 0.035); ctx.globalAlpha = 1;
     // readout
     if (box.dataset.k !== String(act)) {
-      const cu = curves[act];
-      box.dataset.k = String(act);
-      box.innerHTML = `<b>&gt; RAMIFICATION CURVE:</b> ${cu.name}<br><b>&gt; RESIDUE:</b> ∂(α) = [${cu.res}] ∈ ℂ(C)<sup>×</sup>/ℂ(C)<sup>×2</sup><br>` +
-        `<b>&gt; RESIDUE COVER:</b> double cover of C ≅ ℙ¹, branched at ${cu.nodes}<span class="blink">_</span>`;
+      const cu = info[act]; box.dataset.k = String(act);
+      box.innerHTML = `<b>&gt; RAMIFICATION CURVE:</b> ${cu.name}<br><b>&gt; RESIDUE:</b> ${cu.res}<br><b>&gt; RESIDUE COVER:</b> ${cu.cov}<span class="blink">_</span>`;
     }
     if (run) raf = requestAnimationFrame(draw);
   };
-  const pick = (ev) => {
-    const r = cv.getBoundingClientRect(), x = ev.clientX - r.left, y = ev.clientY - r.top, c = W / 2, R = W * 0.40, tol = W * 0.05;
-    const dr = Math.hypot(x - c, y - c);
-    const d = [Math.abs(x - c) + (dr > R + tol ? 1e9 : 0), Math.abs(y - c) + (dr > R + tol ? 1e9 : 0), Math.abs(dr - R)];
-    const m = Math.min(...d);
-    hover = m < tol ? d.indexOf(m) : -1;
-  };
-  cv.addEventListener("pointermove", pick);
-  cv.addEventListener("pointerdown", pick);
-  cv.addEventListener("pointerleave", () => { hover = -1; });
   window.addEventListener("resize", () => { if (run) size(); });
   const still = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   window.ramStart = (on) => {
