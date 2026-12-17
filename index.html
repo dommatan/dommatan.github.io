@@ -392,11 +392,11 @@
   let wcMax = 0; for (let i = 0; i < 400; i++) wcMax = Math.max(wcMax, wConic(2 * Math.PI * i / 400));
   // ---- camera ----
   let yaw = 0, cy = 0, cs = 0;
-  const PITCH = 0.62, cp = Math.cos(PITCH), sp = Math.sin(PITCH), DIST = 4.2;
+  const PITCH = 0.42, cp = Math.cos(PITCH), sp = Math.sin(PITCH), DIST = 6.5;
   const proj = (x, y, z) => {
     const xr = x * cy - y * cs, yr = x * cs + y * cy;
-    const depth = yr * cp - z * sp + DIST, f = (W * 0.86) / depth;
-    return [W / 2 + xr * f, W * 0.66 - (z * cp + yr * sp) * f, depth];
+    const depth = yr * cp - z * sp + DIST, f = (W * 1.32) / depth;
+    return [W / 2 + xr * f, W * 0.765 - (z * cp + yr * sp) * f, depth];
   };
   const segs = [];
   const addPath = (P, col, alpha, wdt, glow) => {
@@ -405,7 +405,7 @@
   const rgba = (c, a) => `rgba(${c[0]},${c[1]},${c[2]},${a})`;
   const draw = (now) => {
     const T = (now - t0) / 1000;
-    yaw = 0.32 * Math.sin(T * 0.17); cy = Math.cos(yaw); cs = Math.sin(yaw);
+    yaw = 0.22 * T; cy = Math.cos(yaw); cs = Math.sin(yaw);
     ctx.fillStyle = "#05031a"; ctx.fillRect(0, 0, W, W);
     for (let i = 0; i < 70; i++) {
       const x = (i * 97.3) % W, y = (i * 57.9 + i * i) % W, b = 0.3 + 0.7 * Math.abs(Math.sin(T * 1.3 + i));
@@ -429,7 +429,7 @@
     addPath(baseC, RED, act === 0 ? 1 : 0.75, act === 0 ? 2.6 : 2, 8);
     addPath(baseE, CYAN, act === 1 ? 1 : 0.75, act === 1 ? 2.6 : 2, 8);
     // Z/2 cover over the conic: sheets k = 0,1 at  w·e^{i(φ + kπ)}  in the (up, normal) plane
-    const HC = 1.4, RC = 0.17, phC = 0.9 * T;
+    const HC = 2.35, RC = 0.17, phC = 0.9 * T;
     for (let k = 0; k < 2; k++) {
       const P = [];
       for (let i = 0; i <= N; i++) {
@@ -440,7 +440,7 @@
     }
     // Z/4 cover over the cubic: sheet k at  w·e^{i(φ + kπ/2)} + ρ·e^{i(2φ + kπ)}.
     // Rotating φ by π/2 sends sheet k to sheet k+1 (the deck generator); where w = 0, sheets k and k+2 coincide (index 2).
-    const HE = 0.55, RE = 0.13, RHO = 0.05, phE = 0.7 * T;
+    const HE = 1.2, RE = 0.13, RHO = 0.05, phE = 0.7 * T;
     for (let k = 0; k < 4; k++) {
       const P = [];
       for (let i = 0; i <= N; i++) {
@@ -455,7 +455,7 @@
     segs.sort((s, t) => t[2] - s[2]);
     ctx.lineCap = "round";
     for (const [p, q, d, col, al, wd, gl] of segs) {
-      const fade = Math.max(0.35, Math.min(1, 1.25 - (d - DIST) * 0.55));
+      const fade = Math.max(0.4, Math.min(1, 1.1 - (d - DIST) * 0.35));
       ctx.strokeStyle = rgba(col, al * fade); ctx.lineWidth = wd; ctx.shadowColor = rgba(col, 1); ctx.shadowBlur = gl;
       ctx.beginPath(); ctx.moveTo(p[0], p[1]); ctx.lineTo(q[0], q[1]); ctx.stroke();
     }
